@@ -1,5 +1,7 @@
 const { EleventyRenderPlugin } = require("@11ty/eleventy");
 
+const jobSlug = require("./scripts/lib/job-slug");
+
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPlugin(EleventyRenderPlugin);
 
@@ -56,23 +58,23 @@ module.exports = function (eleventyConfig) {
   });
 
   // Slug filter for job URLs
-  eleventyConfig.addFilter("jobSlug", (job) => {
-    const base = `${job.company}-${job.position}-${job.location || ""}`
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "")
-      .substring(0, 80);
-    
-    // Hash of the description URL to guarantee uniqueness
-    let hash = 0;
-    const desc = job.description || "";
-    for (let i = 0; i < desc.length; i++) {
-      hash = (hash << 5) - hash + desc.charCodeAt(i);
-      hash |= 0;
-    }
-    const hashStr = Math.abs(hash).toString(36).substring(0, 4);
-    
-    return `${base}-${hashStr}`;
+  eleventyConfig.addFilter("jobSlug", jobSlug);
+
+  // Open jobs to show on a "position closed" page: same company first,
+  // then same country, then the newest ones.
+  eleventyConfig.addFilter("similarOpenJobs", (jobs, closed, limit = 6) => {
+    const countryOf = (job) =>
+      ((job.country || "").trim() || String(job.location || "").split(",").pop().trim()).toLowerCase();
+    const company = String(closed.company || "").toLowerCase();
+    const country = String(closed.country || "").toLowerCase();
+    const score = (job) =>
+      (String(job.company || "").toLowerCase() === company ? 2 : 0) +
+      (country && countryOf(job) === country ? 1 : 0);
+    return (jobs || [])
+      .map((job, i) => ({ job, i, s: score(job) }))
+      .sort((x, y) => y.s - x.s || x.i - y.i)
+      .slice(0, limit)
+      .map((x) => x.job);
   });
 
   // Extract city from location string (before the comma)

@@ -1,0 +1,70 @@
+---
+pagination:
+  data: closedJobs
+  size: 1
+  alias: closed
+permalink: "/visa-sponsored-jobs/{{ closed.slug }}/index.html"
+layout: layouts/base.njk
+# Closed jobs stay reachable for visitors and old links, but are not
+# advertised in the sitemap and carry no JobPosting markup.
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ closed.position }} at {{ closed.company }} (position closed)"
+  description: "The {{ closed.position }} role at {{ closed.company }}{% if closed.location %} in {{ closed.location }}{% endif %} is no longer open. See similar open jobs with visa sponsorship."
+---
+{# Data comes from scripts/build-closed-jobs.js (jobs removed from jobs.json). #}
+{% set similar = jobs | similarOpenJobs(closed, 6) %}
+
+<section class="bg-gradient-to-b from-brand-50 to-white dark:from-gray-900 dark:to-gray-950 py-12" data-pagefind-ignore="all">
+  <div class="max-w-3xl mx-auto px-4">
+    <nav class="text-sm text-gray-500 dark:text-gray-400 mb-6">
+      <a href="/" class="hover:text-brand-600">Home</a>
+      <span class="mx-2">/</span>
+      <a href="/visa-sponsored-jobs/" class="hover:text-brand-600">Jobs</a>
+      <span class="mx-2">/</span>
+      <span class="text-gray-900 dark:text-white truncate max-w-[200px] inline-block align-bottom">{{ closed.position }}</span>
+    </nav>
+
+    <div class="card p-6 sm:p-8 mb-8">
+      <div class="flex items-start gap-4 pb-6 border-b dark:border-gray-800">
+        <img src="{{ closed.logo or '/favicon/android-chrome-192x192.png' }}" alt="{{ closed.company }}" class="w-16 h-16 rounded-xl object-cover shrink-0 border dark:border-gray-800" onerror="this.onerror=null;this.src='/favicon/android-chrome-192x192.png'">
+        <div>
+          <p class="inline-block text-xs font-semibold uppercase tracking-wide px-2 py-1 rounded bg-gray-200 text-gray-700 dark:bg-gray-800 dark:text-gray-300 mb-2">Position closed</p>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 dark:text-white mb-2 leading-tight">{{ closed.position }}</h1>
+          <p class="text-lg text-gray-600 dark:text-gray-400 font-medium mb-1">{{ closed.company }}</p>
+          {% if closed.location %}
+          <p class="flex items-center gap-1 text-sm text-gray-500 dark:text-gray-400">
+            <i data-lucide="map-pin" class="w-4 h-4"></i>
+            {{ closed.location }}
+          </p>
+          {% endif %}
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-700 dark:text-gray-300">
+          This listing was removed from VisaJobs.xyz on {{ closed.closed_at }} and is no longer accepting applications through us.
+        </p>
+        <a href="/visa-sponsored-jobs/" class="btn-primary w-full sm:w-auto inline-flex items-center justify-center shrink-0">
+          Browse {{ jobs | length }} open jobs
+          <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+        </a>
+      </div>
+    </div>
+
+    {% if similar.length %}
+    <h2 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Similar open jobs</h2>
+    <div class="space-y-3 mb-8">
+      {% for job in similar %}
+      <a href="/visa-sponsored-jobs/{{ job | jobSlug }}/" class="card p-4 flex items-center gap-4 hover:border-brand-400 transition-colors">
+        <img src="{{ job | companyLogo }}" alt="{{ job.company }}" class="w-10 h-10 rounded-lg object-cover shrink-0 border dark:border-gray-800" loading="lazy" onerror="this.onerror=null;this.src='/favicon/android-chrome-192x192.png'">
+        <div class="min-w-0">
+          <p class="font-semibold text-gray-900 dark:text-white truncate">{{ job.position }}</p>
+          <p class="text-sm text-gray-500 dark:text-gray-400 truncate">{{ job.company }}{% if job.location %} · {{ job.location }}{% endif %}</p>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>

@@ -1,7 +1,9 @@
 ---
 layout: layouts/base.njk
-title: "Visa Sponsorship Jobs & Relocation Assistance — 320+ Roles Worldwide"
-description: "Find 320+ tech jobs with visa sponsorship and relocation packages across Europe. Companies like Stripe, Revolut, Spotify, and Cloudflare are hiring. Free, updated weekly."
+eleventyComputed:
+  # The job count comes from the real data, so it can never go stale.
+  title: "Visa Sponsorship Jobs & Relocation Assistance — {{ jobs | length }} Open Roles"
+  description: "Browse {{ jobs | length }} open jobs with visa sponsorship and relocation support. Every listing links to the employer's own posting. Free, updated daily."
 ogImage: "https://visajobs.xyz/media/og-image.png"
 ---
 
@@ -94,7 +96,7 @@ ogImage: "https://visajobs.xyz/media/og-image.png"
             <div class="flex flex-wrap gap-2">
               {% if job.reloc %}<span class="badge badge-reloc">{{ job.reloc }}</span>{% endif %}
               {% if job.visa %}<span class="badge badge-visa">{{ job.visa }}</span>{% endif %}
-              {% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}{% if job.contract %}<span class="badge badge-contract">{{ job.contract }}</span>{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}{% endif %}
+              {% if job.contract %}<span class="badge badge-contract">{{ job.contract }}</span>{% endif %}
             </div>
           </div>
           <a href="{{ job.description }}" target="_blank" rel="noopener" class="job-card-apply">
