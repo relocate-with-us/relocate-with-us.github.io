@@ -1,0 +1,5501 @@
+[
+  {
+    "slug": "multiverse-computing-senior-devops-engineer-barcelona-spain-wqmz",
+    "company": "Multiverse Computing",
+    "position": "Senior DevOps Engineer",
+    "location": "Barcelona, Spain",
+    "country": "Spain",
+    "logo": "",
+    "closed_at": "2026-12-11"
+  },
+  {
+    "slug": "n26-senior-product-manager-investments-barcelona-spain-k0gy",
+    "company": "N26",
+    "position": "Senior Product Manager - Investments",
+    "location": "Barcelona, Spain",
+    "country": "Spain",
+    "logo": "",
+    "closed_at": "2026-12-10"
+  },
+  {
+    "slug": "paypay-senior-data-science-engineer-senior-machine-learning-engineer-applied-ins-bf6w",
+    "company": "PayPay",
+    "position": "Senior Data Science Engineer / Senior Machine Learning Engineer (Applied Insights)",
+    "location": "Tokyo, Japan",
+    "country": "Japan",
+    "logo": "",
+    "closed_at": "2026-12-10"
+  },
+  {
+    "slug": "monzo-lead-product-designer-growth-remote-cardiff-united-kingdom-yee8",
+    "company": "Monzo",
+    "position": "Lead Product Designer, Growth",
+    "location": "Remote, Cardiff, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-12-09"
+  },
+  {
+    "slug": "monzo-product-hiring-lead-london-united-kingdom-x31f",
+    "company": "Monzo",
+    "position": "Product Hiring Lead",
+    "location": "London, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-12-09"
+  },
+  {
+    "slug": "monzo-techops-platform-specialist-remote-cardiff-united-kingdom-xyjc",
+    "company": "Monzo",
+    "position": "TechOps Platform Specialist",
+    "location": "Remote, Cardiff, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-12-09"
+  },
+  {
+    "slug": "n26-senior-manager-complaints-operations-service-delivery-madrid-spain-cs0f",
+    "company": "N26",
+    "position": "Senior Manager Complaints Operations & Service Delivery",
+    "location": "Madrid, Spain",
+    "country": "Spain",
+    "logo": "",
+    "closed_at": "2026-12-09"
+  },
+  {
+    "slug": "n26-afc-senior-associate-sar-delegate-paris-france-t449",
+    "company": "N26",
+    "position": "AFC Senior Associate / SAR Delegate",
+    "location": "Paris, France",
+    "country": "France",
+    "logo": "",
+    "closed_at": "2026-12-08"
+  },
+  {
+    "slug": "n26-senior-site-reliability-engineer-connectivity-berlin-germany-o674",
+    "company": "N26",
+    "position": "Senior Site Reliability Engineer - Connectivity",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-12-07"
+  },
+  {
+    "slug": "n26-site-reliability-engineer-data-platform-berlin-germany-ig9k",
+    "company": "N26",
+    "position": "Site Reliability Engineer - Data Platform",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-12-07"
+  },
+  {
+    "slug": "monzo-senior-software-engineer-barcelona-spain-xft3",
+    "company": "Monzo",
+    "position": "Senior Software Engineer",
+    "location": "Barcelona, Spain",
+    "country": "Spain",
+    "logo": "",
+    "closed_at": "2026-12-04"
+  },
+  {
+    "slug": "n26-associate-product-designer-wealth-building-and-lending-barcelona-spain-n5kd",
+    "company": "N26",
+    "position": "Associate Product Designer - Wealth building and Lending",
+    "location": "Barcelona, Spain",
+    "country": "Spain",
+    "logo": "",
+    "closed_at": "2026-12-04"
+  },
+  {
+    "slug": "odoo-software-developer-hybrid-belgium-3-days-week-8ybj",
+    "company": "Odoo",
+    "position": "Software Developer",
+    "location": "Hybrid (Belgium, 3 days/week)",
+    "country": "3 days/week)",
+    "logo": "",
+    "closed_at": "2026-12-04"
+  },
+  {
+    "slug": "monzo-senior-third-party-risk-manager-remote-london-united-kingdom-yduj",
+    "company": "Monzo",
+    "position": "Senior Third Party Risk Manager",
+    "location": "Remote, London, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-12-03"
+  },
+  {
+    "slug": "monzo-strategy-operations-manager-dublin-ireland-x36j",
+    "company": "Monzo",
+    "position": "Strategy & Operations Manager",
+    "location": "Dublin, Ireland",
+    "country": "Ireland",
+    "logo": "",
+    "closed_at": "2026-12-03"
+  },
+  {
+    "slug": "anthropic-campaign-manager-san-francisco-ca-united-states-3rr3",
+    "company": "Anthropic",
+    "position": "Campaign Manager",
+    "location": "San Francisco, CA, United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "anthropic-head-of-campaign-operations-san-francisco-ca-united-states-3rp6",
+    "company": "Anthropic",
+    "position": "Head of Campaign Operations",
+    "location": "San Francisco, CA, United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "anthropic-industry-principal-insurance-new-york-ny-united-states-cc3s",
+    "company": "Anthropic",
+    "position": "Industry Principal, Insurance",
+    "location": "New York, NY, United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "anthropic-program-manager-cloud-partners-san-francisco-ca-united-states-3rsd",
+    "company": "Anthropic",
+    "position": "Program Manager, Cloud Partners",
+    "location": "San Francisco, CA, United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "anthropic-research-engineer-finetuning-san-francisco-ca-united-states-ds64",
+    "company": "Anthropic",
+    "position": "Research Engineer, Finetuning",
+    "location": "San Francisco, CA, United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "anthropic-software-engineer-model-to-product-behavior-engineering-san-francisco--hfoo",
+    "company": "Anthropic",
+    "position": "Software Engineer, Model-to-Product Behavior Engineering",
+    "location": "San Francisco, CA, United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "monzo-senior-treasury-product-control-analyst-remote-cardiff-united-kingdom-xfpa",
+    "company": "Monzo",
+    "position": "Senior Treasury Product Control Analyst",
+    "location": "Remote, Cardiff, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "n26-compliance-and-prevention-associate-complaints-management-fluent-german-berl-p4wk",
+    "company": "N26",
+    "position": "Compliance and Prevention Associate (Complaints Management) (Fluent German)",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "n26-forecasting-expert-madrid-spain-hipn",
+    "company": "N26",
+    "position": "Forecasting Expert",
+    "location": "Madrid, Spain",
+    "country": "Spain",
+    "logo": "",
+    "closed_at": "2026-12-02"
+  },
+  {
+    "slug": "anthropic-manager-applied-ai-architect-seoul-south-korea-po34",
+    "company": "Anthropic",
+    "position": "Manager, Applied AI Architect",
+    "location": "Seoul, South Korea",
+    "country": "South Korea",
+    "logo": "",
+    "closed_at": "2026-11-30"
+  },
+  {
+    "slug": "monzo-senior-regulatory-reporting-analyst-london-united-kingdom-xgay",
+    "company": "Monzo",
+    "position": "Senior Regulatory Reporting Analyst",
+    "location": "London, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-11-30"
+  },
+  {
+    "slug": "monzo-staff-brand-designer-london-united-kingdom-xfqo",
+    "company": "Monzo",
+    "position": "Staff Brand Designer",
+    "location": "London, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-11-30"
+  },
+  {
+    "slug": "about-you-machine-learning-engineer-search-discovery-hamburg-germany-afgu",
+    "company": "ABOUT YOU",
+    "position": "Machine Learning Engineer - Search & Discovery",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/aboutyou_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-backend-development-tech-lead-f-m-d-hamburg-germany-t7g5",
+    "company": "adjoe",
+    "position": "Backend Development Tech Lead (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-business-intelligence-analyst-f-m-d-hamburg-germany-ipsa",
+    "company": "adjoe",
+    "position": "Business Intelligence Analyst (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-devops-engineer-f-m-d-hamburg-germany-xwou",
+    "company": "adjoe",
+    "position": "DevOps Engineer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-ios-developer-f-m-d-hamburg-germany-qi5v",
+    "company": "adjoe",
+    "position": "iOS Developer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-it-system-analyst-f-m-d-hamburg-germany-w1xh",
+    "company": "adjoe",
+    "position": "IT System Analyst (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-machine-learning-engineer-f-m-d-hamburg-germany-6kmq",
+    "company": "adjoe",
+    "position": "Machine Learning Engineer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-mobile-developer-f-m-d-hamburg-germany-kvw1",
+    "company": "adjoe",
+    "position": "Mobile Developer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-product-lead-playtime-supply-f-m-d-hamburg-germany-wy7n",
+    "company": "adjoe",
+    "position": "Product Lead – Playtime Supply (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-qa-engineer-anti-fraud-team-f-m-d-hamburg-germany-8d13",
+    "company": "adjoe",
+    "position": "QA Engineer (Anti-Fraud Team) f/m/d",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-qa-engineer-f-m-d-hamburg-germany-z0gv",
+    "company": "adjoe",
+    "position": "QA Engineer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-android-mobile-developer-f-m-d-hamburg-germany-uddz",
+    "company": "adjoe",
+    "position": "Senior Android Mobile Developer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-bi-analyst-anti-fraud-f-m-d-hamburg-germany-aqj3",
+    "company": "adjoe",
+    "position": "Senior BI Analyst (Anti-Fraud) (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-data-engineer-f-m-d-hamburg-germany-3nmr",
+    "company": "adjoe",
+    "position": "Senior Data Engineer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-data-scientist-f-m-d-hamburg-germany-mf5l",
+    "company": "adjoe",
+    "position": "Senior Data Scientist (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-data-scientist-recommendation-systems-expert-f-m-d-hamburg-germany-4xi1",
+    "company": "adjoe",
+    "position": "Senior Data Scientist (Recommendation Systems Expert) (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-devops-engineer-f-m-d-hamburg-germany-93nz",
+    "company": "adjoe",
+    "position": "Senior DevOps Engineer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-devops-engineer-f-m-d-hamburg-germany-m1fp",
+    "company": "adjoe",
+    "position": "Senior DevOps Engineer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-frontend-developer-f-m-d-hamburg-germany-nw68",
+    "company": "adjoe",
+    "position": "Senior Frontend Developer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-frontend-developer-f-m-d-hamburg-germany-ygdq",
+    "company": "adjoe",
+    "position": "Senior Frontend Developer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-go-backend-developer-anti-fraud-f-m-d-hamburg-germany-oiz9",
+    "company": "adjoe",
+    "position": "Senior Go Backend Developer (Anti-Fraud) (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-go-backend-developer-demand-solutions-f-m-d-hamburg-germany-9q5n",
+    "company": "adjoe",
+    "position": "Senior Go Backend Developer (Demand Solutions) (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-go-backend-developer-f-m-d-hamburg-germany-xmge",
+    "company": "adjoe",
+    "position": "Senior Go Backend Developer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-product-manager-f-m-d-hamburg-germany-5z7d",
+    "company": "adjoe",
+    "position": "Senior Product Manager (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-qa-engineer-f-m-d-hamburg-germany-5y1h",
+    "company": "adjoe",
+    "position": "Senior QA Engineer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-senior-qa-engineer-manual-testing-f-m-d-hamburg-germany-j9ni",
+    "company": "adjoe",
+    "position": "Senior QA Engineer (Manual Testing) (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adjoe-technical-product-lead-f-m-d-hamburg-germany-med6",
+    "company": "adjoe",
+    "position": "Technical Product Lead (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/adjoe_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adyen-machine-learning-engineer-amsterdam-netherlands-fqg0",
+    "company": "Adyen",
+    "position": "Machine Learning Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/adyen_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "adyen-senior-data-platform-engineer-amsterdam-netherlands-mp0u",
+    "company": "Adyen",
+    "position": "Senior Data Platform Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/adyen_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "affirm-senior-software-engineer-backend-merchant-data-platform-remote-spain-vu77",
+    "company": "Affirm",
+    "position": "Senior Software Engineer, Backend - Merchant Data Platform",
+    "location": "Remote, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/affirm_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "allsides-3d-machine-learning-engineer-bressanone-italy-k290",
+    "company": "AllSides",
+    "position": "3D Machine Learning Engineer",
+    "location": "Bressanone, Italy",
+    "country": "Italy",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "anthropic-data-science-and-analytics-go-to-market-san-francisco-usa-mbdk",
+    "company": "Anthropic",
+    "position": "Data Science and Analytics, Go to Market",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/anthropicresearch_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "anthropic-engineering-manager-api-experience-san-francisco-usa-m3r5",
+    "company": "Anthropic",
+    "position": "Engineering Manager, API Experience",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/anthropicresearch_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "anthropic-research-engineer-horizons-london-united-kingdom-hdzt",
+    "company": "Anthropic",
+    "position": "Research Engineer, Horizons",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/anthropicresearch_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "applike-group-gmbh-senior-agile-coach-f-m-d-hamburg-germany-v0p4",
+    "company": "Applike Group GmbH",
+    "position": "Senior Agile Coach (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/applike_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "artie-technologies-product-engineer-san-francisco-california-united-states-8q0t",
+    "company": "Artie Technologies",
+    "position": "Product Engineer",
+    "location": "San Francisco, California, United States",
+    "country": "United States",
+    "logo": "/media/artie_technologies_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "artie-technologies-senior-business-development-representative-enterprise-san-fra-z31y",
+    "company": "Artie Technologies",
+    "position": "Senior Business Development Representative - Enterprise",
+    "location": "San Francisco, California, United States",
+    "country": "United States",
+    "logo": "/media/artie_technologies_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "artie-technologies-senior-software-engineer-san-francisco-california-united-stat-ze6r",
+    "company": "Artie Technologies",
+    "position": "Senior Software Engineer",
+    "location": "San Francisco, California, United States",
+    "country": "United States",
+    "logo": "/media/artie_technologies_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "artie-technologies-technical-enterprise-ae-san-francisco-california-united-state-vt8l",
+    "company": "Artie Technologies",
+    "position": "Technical Enterprise AE",
+    "location": "San Francisco, California, United States",
+    "country": "United States",
+    "logo": "/media/artie_technologies_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "ashby-senior-software-engineer-product-engineering-eu-remote-europe-kufj",
+    "company": "Ashby",
+    "position": "Senior Software Engineer, Product Engineering, EU",
+    "location": "Remote, Europe 🇪🇺",
+    "country": "Europe 🇪🇺",
+    "logo": "/media/ashby_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "ashby-staff-platform-engineer-eu-remote-europe-jq24",
+    "company": "Ashby",
+    "position": "Staff Platform Engineer, EU",
+    "location": "Remote, Europe 🇪🇺",
+    "country": "Europe 🇪🇺",
+    "logo": "/media/ashby_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "augustus-engineering-fellowship-berlin-x883",
+    "company": "Augustus",
+    "position": "Engineering Fellowship",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "augustus-product-manager-berlin-r9v2",
+    "company": "Augustus",
+    "position": "Product Manager",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "augustus-security-engineer-berlin-x282",
+    "company": "Augustus",
+    "position": "Security Engineer",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "awork-senior-software-engineer-frontend-hamburg-germany-poai",
+    "company": "awork",
+    "position": "Senior Software Engineer - Frontend",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/awork_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "bah-partners-c-developers-top-tier-buyside-trading-firms-open-to-non-finance-vis-xfic",
+    "company": "BAH Partners",
+    "position": "C++ Developers – Top-Tier Buyside Trading Firms (Open to Non-Finance - Visa Sponsorship Available)",
+    "location": "Singapore",
+    "country": "Singapore",
+    "logo": "/media/bah_partners_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "balerion-ai-software-fde-ai-engineers-san-francisco-ca-m428",
+    "company": "Balerion AI",
+    "position": "Software + FDE + AI Engineers",
+    "location": "San Francisco, CA",
+    "country": "CA",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "bank-for-international-settlements-bis-data-governance-engineer-basel-switzerlan-bt5o",
+    "company": "Bank for International Settlements – BIS",
+    "position": "Data Governance Engineer",
+    "location": "Basel, Switzerland 🇨🇭",
+    "country": "Switzerland 🇨🇭",
+    "logo": "/media/bis_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "bank-for-international-settlements-bis-head-of-it-development-basel-switzerland-bt5o",
+    "company": "Bank for International Settlements – BIS",
+    "position": "Head of IT Development",
+    "location": "Basel, Switzerland 🇨🇭",
+    "country": "Switzerland 🇨🇭",
+    "logo": "/media/bis_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "bank-for-international-settlements-bis-risk-analyst-basel-switzerland-bt5o",
+    "company": "Bank for International Settlements – BIS",
+    "position": "Risk Analyst",
+    "location": "Basel, Switzerland 🇨🇭",
+    "country": "Switzerland 🇨🇭",
+    "logo": "/media/bis_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "bank-of-canada-senior-cyber-security-specialist-ottawa-canada-jqj8",
+    "company": "Bank of Canada",
+    "position": "Senior Cyber Security Specialist",
+    "location": "Ottawa, Canada 🇨🇦",
+    "country": "Canada 🇨🇦",
+    "logo": "/media/bankofcanada_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "birch-senior-data-scientist-remote-germany-aqg3",
+    "company": "Birch",
+    "position": "Senior Data Scientist",
+    "location": "remote, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/birch_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "bmw-group-software-developer-autonomous-driving-munich-germany-7jdt",
+    "company": "BMW Group",
+    "position": "Software Developer - Autonomous Driving",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/bmw_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "bondaval-full-stack-engineer-london-united-kingdom-f7op",
+    "company": "Bondaval",
+    "position": "Full Stack Engineer",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/bondaval_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "booking-com-machine-learning-scientist-amsterdam-netherlands-o8rz",
+    "company": "Booking.com",
+    "position": "Machine Learning Scientist",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/bookingcom_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "booking-com-staff-machine-learning-engineer-search-ranking-amsterdam-netherlands-4d2n",
+    "company": "Booking.com",
+    "position": "Staff Machine Learning Engineer - Search Ranking",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/bookingcom_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "byborg-enterprises-content-marketing-manager-neudorf-weimershof-luxembourg-dse2",
+    "company": "Byborg Enterprises",
+    "position": "Content Marketing Manager",
+    "location": "Neudorf-Weimershof, Luxembourg 🇱🇺",
+    "country": "Luxembourg 🇱🇺",
+    "logo": "/media/byborg_enterprises_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "c-teleport-lead-software-engineer-team-lead-billing-squad-netherlands-lr6e",
+    "company": "C Teleport",
+    "position": "Lead Software Engineer (Team Lead) - Billing Squad",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "capua-graduate-program-london-united-kingdom-vanh",
+    "company": "Capua",
+    "position": "Graduate Program",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/capua_pp.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-data-scientist-search-recommendations-amsterdam-netherlands-t08z",
+    "company": "Catawiki",
+    "position": "Data Scientist - Search & Recommendations",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-engineering-manager-shipping-lisbon-portugal-ejlb",
+    "company": "Catawiki",
+    "position": "Engineering Manager - Shipping",
+    "location": "Lisbon, Portugal",
+    "country": "Portugal",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-lead-security-engineer-netherlands-kqhp",
+    "company": "Catawiki",
+    "position": "Lead Security Engineer",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-platform-engineer-lisbon-lisbon-portugal-z2vs",
+    "company": "Catawiki",
+    "position": "Platform Engineer",
+    "location": "Lisbon, Lisbon, Portugal",
+    "country": "Portugal",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-qa-automation-engineer-portugal-ofs2",
+    "company": "Catawiki",
+    "position": "QA Automation Engineer",
+    "location": "Portugal",
+    "country": "Portugal",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-security-engineer-netherlands-o6ql",
+    "company": "Catawiki",
+    "position": "Security Engineer",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-security-tech-lead-manager-netherlands-4i1q",
+    "company": "Catawiki",
+    "position": "Security Tech Lead Manager",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-senior-backend-software-engineer-portugal-xbi6",
+    "company": "Catawiki",
+    "position": "Senior Backend Software Engineer",
+    "location": "Portugal",
+    "country": "Portugal",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-senior-data-scientist-machine-learning-portugal-xjbm",
+    "company": "Catawiki",
+    "position": "Senior Data Scientist - Machine Learning",
+    "location": "Portugal",
+    "country": "Portugal",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-senior-manager-data-engineering-machine-learning-netherlands-4ivx",
+    "company": "Catawiki",
+    "position": "Senior Manager – Data Engineering & Machine Learning",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-senior-product-manager-demand-netherlands-v6eu",
+    "company": "Catawiki",
+    "position": "Senior Product Manager - Demand",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-senior-product-manager-search-ranking-netherlands-sqbu",
+    "company": "Catawiki",
+    "position": "Senior Product Manager - Search & Ranking",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-senior-product-manager-shipping-portugal-le56",
+    "company": "Catawiki",
+    "position": "Senior Product Manager - Shipping",
+    "location": "Portugal",
+    "country": "Portugal",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "catawiki-senior-software-engineer-developer-experience-platform-portugal-o3ev",
+    "company": "Catawiki",
+    "position": "Senior Software Engineer – Developer Experience (Platform)",
+    "location": "Portugal",
+    "country": "Portugal",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "cloud-bc-labs-sr-data-engineer-columbus-usa-6vc9",
+    "company": "Cloud BC Labs",
+    "position": "Sr Data Engineer",
+    "location": "Columbus, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/logo_cbc.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "cloudflare-senior-software-engineer-distributed-systems-lisbon-portugal-bmpr",
+    "company": "Cloudflare",
+    "position": "Senior Software Engineer - Distributed Systems",
+    "location": "Lisbon, Portugal 🇵🇹",
+    "country": "Portugal 🇵🇹",
+    "logo": "/media/cloudflare_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "cloudflare-senior-software-engineer-workers-runtime-london-united-kingdom-9yyh",
+    "company": "Cloudflare",
+    "position": "Senior Software Engineer - Workers Runtime",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/cloudflare_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "cloudflare-software-engineer-all-levels-london-united-kingdom-ei24",
+    "company": "Cloudflare",
+    "position": "Software Engineer, All Levels",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/cloudflare_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "contentful-enterprise-account-executive-au-sydney-australia-7cm8",
+    "company": "contentful",
+    "position": "Enterprise Account Executive - AU",
+    "location": "Sydney, Australia",
+    "country": "Australia",
+    "logo": "/media/contentful_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "contentful-enterprise-account-executive-dach-f-m-d-london-u8zs",
+    "company": "contentful",
+    "position": "Enterprise Account Executive - DACH (f/m/d)",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/contentful_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "contentful-enterprise-account-executive-france-f-m-d-london-tpcw",
+    "company": "contentful",
+    "position": "Enterprise Account Executive - France (f/m/d)",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/contentful_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "contentful-enterprise-account-executive-french-speaking-f-m-d-london-ahgb",
+    "company": "contentful",
+    "position": "Enterprise Account Executive - French Speaking (f/m/d)",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/contentful_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "contentful-enterprise-account-executive-german-speaking-f-m-d-london-ukpa",
+    "company": "contentful",
+    "position": "Enterprise Account Executive - German Speaking (f/m/d)",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/contentful_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "contentful-senior-data-engineer-analytics-berlin-germany-w5vw",
+    "company": "Contentful",
+    "position": "Senior Data Engineer - Analytics",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/contentful_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "contentful-senior-software-engineer-platform-berlin-germany-6doe",
+    "company": "Contentful",
+    "position": "Senior Software Engineer - Platform",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/contentful_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "contentful-software-engineer-core-apis-berlin-germany-gahp",
+    "company": "Contentful",
+    "position": "Software Engineer - Core APIs",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/contentful_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "coolblue-team-lead-front-end-react-rotterdam-netherlands-msij",
+    "company": "Coolblue",
+    "position": "Team Lead Front-End React",
+    "location": "Rotterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/coolblue_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "coolblue-web-backend-developer-utrecht-netherlands-kjga",
+    "company": "Coolblue",
+    "position": "Web Backend Developer",
+    "location": "Utrecht, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/coolblue_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "dashlane-engineering-manager-core-features-paris-france-tl6q",
+    "company": "dashlane",
+    "position": "Engineering Manager - Core Features",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/dashlane_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "dashlane-engineering-manager-porto-portugal-ui6g",
+    "company": "dashlane",
+    "position": "Engineering Manager",
+    "location": "Porto, Portugal 🇵🇹",
+    "country": "Portugal 🇵🇹",
+    "logo": "/media/dashlane_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "dashlane-senior-people-partner-paris-france-tyuh",
+    "company": "dashlane",
+    "position": "Senior People Partner",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/dashlane_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "dashlane-senior-product-manager-integrations-paris-france-uvcy",
+    "company": "dashlane",
+    "position": "Senior Product Manager - Integrations",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/dashlane_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "dashlane-senior-software-engineer-backend-paris-france-vehs",
+    "company": "dashlane",
+    "position": "Senior Software Engineer - Backend",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/dashlane_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "dashlane-senior-software-engineer-backend-porto-portugal-tyej",
+    "company": "dashlane",
+    "position": "Senior Software Engineer - Backend",
+    "location": "Porto, Portugal 🇵🇹",
+    "country": "Portugal 🇵🇹",
+    "logo": "/media/dashlane_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "dashlane-senior-software-engineer-web-paris-france-uv90",
+    "company": "dashlane",
+    "position": "Senior Software Engineer - Web",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/dashlane_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "dashlane-senior-software-engineer-web-porto-portugal-ufzv",
+    "company": "dashlane",
+    "position": "Senior Software Engineer - Web",
+    "location": "Porto, Portugal 🇵🇹",
+    "country": "Portugal 🇵🇹",
+    "logo": "/media/dashlane_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "datadog-enterprise-account-executive-uki-public-sector-london-1iqe",
+    "company": "Datadog",
+    "position": "Enterprise Account Executive (UKI) - Public Sector",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/datadog_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "datadog-partner-solutions-architect-pan-emea-gsi-lisbon-portugal-2k4u",
+    "company": "Datadog",
+    "position": "Partner Solutions Architect (Pan-EMEA GSI)",
+    "location": "Lisbon, Portugal",
+    "country": "Portugal",
+    "logo": "/media/datadog_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "datadog-principal-gsi-partner-manager-accenture-emea-remote-4pac",
+    "company": "Datadog",
+    "position": "Principal GSI Partner Manager - Accenture (EMEA)",
+    "location": "Remote",
+    "country": "Remote",
+    "logo": "/media/datadog_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "datadog-senior-field-enablement-manager-london-s6ij",
+    "company": "Datadog",
+    "position": "Senior Field Enablement Manager",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/datadog_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "datadog-senior-partner-manager-channels-uki-london-lqxb",
+    "company": "Datadog",
+    "position": "Senior Partner Manager - Channels (UKI)",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/datadog_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "datadog-senior-partner-marketing-manager-cloud-channel-london-mur7",
+    "company": "Datadog",
+    "position": "Senior Partner Marketing Manager - Cloud & Channel",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/datadog_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "datadog-services-architect-3-paris-london-london-i38a",
+    "company": "Datadog",
+    "position": "Services Architect 3 - Paris/London",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/datadog_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "deepmind-research-software-engineer-foundation-models-london-united-kingdom-kikm",
+    "company": "DeepMind",
+    "position": "Research Software Engineer - Foundation Models",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/deepmind_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "deepmind-software-engineer-infrastructure-scalability-london-united-kingdom-ucgc",
+    "company": "DeepMind",
+    "position": "Software Engineer - Infrastructure & Scalability",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/deepmind_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "deezer-senior-backend-engineer-customer-monetization-m-f-d-paris-france-x2lo",
+    "company": "Deezer",
+    "position": "Senior Backend Engineer - Customer & Monetization (m/f/d)",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/deezer_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "delivery-hero-engineer-i-android-2026-tech-grad-program-berlin-germany-2zqz",
+    "company": "Delivery Hero",
+    "position": "Engineer I, Android (2026 Tech Grad Program)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/deliveryhero_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "delivery-hero-senior-software-engineer-vendor-growth-all-genders-berlin-germany-b1qh",
+    "company": "Delivery Hero",
+    "position": "Senior Software Engineer - Vendor Growth (all genders)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/deliveryhero_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "doctolib-senior-software-engineer-backend-x-f-m-berlin-germany-y8vi",
+    "company": "Doctolib",
+    "position": "Senior Software Engineer, Backend (x/f/m)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/doctolib_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "doxa-partners-investment-analyst-nex-castle-united-kingdom-5wgc",
+    "company": "DOXA PARTNERS",
+    "position": "​Investment Analyst",
+    "location": "Nex Castle, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/doxa.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "elastic-senior-software-engineer-detections-and-response-remote-spain-tpvc",
+    "company": "Elastic",
+    "position": "Senior Software Engineer, Detections and Response",
+    "location": "Remote, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/elastic_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "elastic-senior-software-engineer-generative-ai-remote-spain-z10d",
+    "company": "Elastic",
+    "position": "Senior Software Engineer, Generative AI",
+    "location": "Remote, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/elastic_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "enmacc-content-marketing-manager-m-f-d-munich-germany-h5u7",
+    "company": "enmacc",
+    "position": "Content Marketing Manager (m/f/d)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/enmacc_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "enmacc-growth-marketing-manager-m-f-d-munich-germany-e0zj",
+    "company": "enmacc",
+    "position": "Growth Marketing Manager (m/f/d)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/enmacc_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "enmacc-product-marketing-manager-m-f-d-munich-germany-nqov",
+    "company": "enmacc",
+    "position": "Product Marketing Manager (m/f/d)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/enmacc_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "enmacc-senior-cloud-engineer-aws-m-f-d-munich-germany-t2jk",
+    "company": "enmacc",
+    "position": "Senior Cloud Engineer - AWS (m/f/d)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/enmacc_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "enmacc-staff-frontend-engineer-m-f-d-munich-germany-t641",
+    "company": "enmacc",
+    "position": "Staff Frontend Engineer (m/f/d)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/enmacc_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "enzo-mobile-app-engineer-heidelberg-germany-hhpn",
+    "company": "Enzo",
+    "position": "Mobile App Engineer",
+    "location": "Heidelberg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/heyenzo_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "ericsson-next-generation-software-developer-stockholm-sweden-3aka",
+    "company": "Ericsson",
+    "position": "Next Generation Software Developer",
+    "location": "Stockholm, Sweden 🇸🇪",
+    "country": "Sweden 🇸🇪",
+    "logo": "/media/ericsson_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "ey-data-analytics-ai-manager-data-governance-dublin-ireland-km1s",
+    "company": "EY",
+    "position": "Data Analytics & AI - Manager - Data Governance",
+    "location": "Dublin, Ireland 🇮🇪",
+    "country": "Ireland 🇮🇪",
+    "logo": "/media/ernstandyoung_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "factor-eleven-senior-backend-engineer-node-js-zagreb-croatia-y8r8",
+    "company": "Factor Eleven",
+    "position": "Senior Backend Engineer - Node.JS",
+    "location": "Zagreb, Croatia 🇭🇷",
+    "country": "Croatia 🇭🇷",
+    "logo": "/media/factoreleven_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "factor-eleven-senior-cloud-engineer-bucharest-romania-q80x",
+    "company": "Factor Eleven",
+    "position": "Senior Cloud Engineer",
+    "location": "Bucharest, Romania 🇷🇴",
+    "country": "Romania 🇷🇴",
+    "logo": "/media/factoreleven_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "factor-eleven-senior-cloud-engineer-frankfurt-germany-bjqu",
+    "company": "Factor Eleven",
+    "position": "Senior Cloud Engineer",
+    "location": "Frankfurt, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/factoreleven_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "figma-software-engineer-infrastructure-london-united-kingdom-8onl",
+    "company": "Figma",
+    "position": "Software Engineer - Infrastructure",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/figma_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "flink-golang-software-engineer-berlin-germany-2zr6",
+    "company": "Flink",
+    "position": "Golang Software Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/flink_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "form3-reporting-data-analyst-6-month-ftc-kjbm",
+    "company": "Form3",
+    "position": "Reporting & Data Analyst (6-Month FTC)",
+    "location": "",
+    "country": "",
+    "logo": "/media/form3_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "form3-senior-digital-marketing-manager-de53",
+    "company": "Form3",
+    "position": "Senior Digital Marketing Manager",
+    "location": "",
+    "country": "",
+    "logo": "/media/form3_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "form3-senior-software-engineer-go-grx0",
+    "company": "Form3",
+    "position": "Senior Software Engineer (Go)",
+    "location": "",
+    "country": "",
+    "logo": "/media/form3_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "form3-senior-software-engineer-go-uk-eu-sponsorship-london-united-kingdom-v7kn",
+    "company": "Form3",
+    "position": "Senior Software Engineer (Go) - UK/EU Sponsorship",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/form3_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "freeletics-devops-engineer-munich-germany-96s1",
+    "company": "Freeletics",
+    "position": "DevOps Engineer",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/freeletics.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "grafana-labs-staff-backend-engineer-adaptive-telemetry-germany-remote-c4oy",
+    "company": "Grafana Labs",
+    "position": "Staff Backend Engineer - Adaptive Telemetry",
+    "location": "Germany (Remote) 🇩🇪",
+    "country": "Germany (Remote) 🇩🇪",
+    "logo": "/media/grafanalabs_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "grafana-labs-staff-software-engineer-kubernetes-monitoring-spain-remote-cibm",
+    "company": "Grafana Labs",
+    "position": "Staff Software Engineer - Kubernetes Monitoring",
+    "location": "Spain (Remote) 🇪🇸",
+    "country": "Spain (Remote) 🇪🇸",
+    "logo": "/media/grafanalabs_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "grammarly-full-stack-software-engineer-berlin-germany-ajz5",
+    "company": "Grammarly",
+    "position": "Full-Stack Software Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/grammarly_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "greenstaff-medical-us-international-physical-therapist-pt-tn-visa-amp-green-card-2nqu",
+    "company": "Greenstaff Medical US International",
+    "position": "Physical Therapist (PT) - TN Visa &amp; Green Card Sponsorship Available",
+    "location": "Canada",
+    "country": "Canada",
+    "logo": "/media/greenstaff_medical_us_international_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hai-robotics-software-engineer-chinese-speaking-hoofddorp-north-holland-netherla-m00q",
+    "company": "Hai Robotics",
+    "position": "Software Engineer (Chinese Speaking)",
+    "location": "Hoofddorp, North Holland, Netherlands",
+    "country": "Netherlands",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "halter-senior-engineer-go-to-market-new-zealand-83gp",
+    "company": "Halter",
+    "position": "Senior Engineer - Go-to-Market",
+    "location": "New Zealand",
+    "country": "New Zealand",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "halter-senior-engineers-product-engineering-auckland-new-zealand-2h4v",
+    "company": "Halter",
+    "position": "Senior Engineers - Product & Engineering",
+    "location": "Auckland, New Zealand",
+    "country": "New Zealand",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "halter-software-engineering-manager-new-zealand-l21z",
+    "company": "Halter",
+    "position": "Software Engineering Manager",
+    "location": "New Zealand",
+    "country": "New Zealand",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "health-match-bc-family-practitioner-general-practitioner-british-columbia-canada-fgmv",
+    "company": "Health Match BC",
+    "position": "Family Practitioner/General Practitioner",
+    "location": "British Columbia, Canada 🇨🇦",
+    "country": "Canada 🇨🇦",
+    "logo": "/media/health_match_bc_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "healthcarelink-community-based-occupational-therapist-adelaide-australia-6oyl",
+    "company": "HealthcareLink",
+    "position": "Community-Based Occupational Therapist",
+    "location": "Adelaide, Australia 🇦🇺",
+    "country": "Australia 🇦🇺",
+    "logo": "/media/healthcarelink_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-anz-senior-systems-enablement-manager-sydney-australia-lb78",
+    "company": "hellofresh",
+    "position": "[ANZ] Senior Systems Enablement Manager",
+    "location": "Sydney, Australia",
+    "country": "Australia",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-associate-director-corporate-strategy-development-all-genders-berlin--2m5s",
+    "company": "hellofresh",
+    "position": "Associate Director, Corporate Strategy & Development (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-engineering-manager-operations-technology-all-genders-berlin-berlin-ruxq",
+    "company": "hellofresh",
+    "position": "Engineering Manager, Operations Technology (All Genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-evergreen-senior-category-manager-berlin-berlin-p6w8",
+    "company": "hellofresh",
+    "position": "[EVERGREEN] Senior Category Manager",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-category-manager-strategic-sourcing-packaging-berlin-berlin-mhtl",
+    "company": "hellofresh",
+    "position": "Senior Category Manager - Strategic Sourcing (Packaging)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-data-scientist-all-genders-berlin-germany-7bqp",
+    "company": "HelloFresh",
+    "position": "Senior Data Scientist (all genders)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-global-mobility-manager-all-genders-berlin-berlin-6yt1",
+    "company": "hellofresh",
+    "position": "Senior Global Mobility Manager (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-lifecycle-manager-reactivations-all-genders-berlin-berlin-qxri",
+    "company": "hellofresh",
+    "position": "Senior Lifecycle Manager, Reactivations (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-manager-corporate-strategy-development-all-genders-berlin-berl-ar12",
+    "company": "hellofresh",
+    "position": "Senior Manager, Corporate Strategy & Development (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-manager-global-product-ops-excellence-all-genders-berlin-berli-rg6i",
+    "company": "hellofresh",
+    "position": "Senior Manager - Global Product Ops Excellence (All Genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-product-designer-growth-consumer-ux-f-m-x-berlin-berlin-kb85",
+    "company": "hellofresh",
+    "position": "Senior Product Designer, Growth & Consumer UX (f/m/x)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-project-manager-sydney-australia-dibn",
+    "company": "hellofresh",
+    "position": "Senior Project Manager",
+    "location": "Sydney, Australia",
+    "country": "Australia",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-service-designer-food-systems-fulfillment-f-m-x-berlin-berlin-r57r",
+    "company": "hellofresh",
+    "position": "Senior Service Designer, Food Systems & Fulfillment (f/m/x)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-senior-ux-strategist-researcher-f-m-x-berlin-berlin-m34h",
+    "company": "hellofresh",
+    "position": "Senior UX Strategist & Researcher (f/m/x)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-software-engineer-marketing-automation-all-genders-berlin-berlin-srq8",
+    "company": "hellofresh",
+    "position": "Software Engineer - Marketing Automation (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-team-lead-seo-geo-all-genders-berlin-berlin-6q5u",
+    "company": "hellofresh",
+    "position": "Team Lead, SEO & GEO (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hennge-senior-frontend-engineer-tokyo-japan-ywn1",
+    "company": "HENNGE",
+    "position": "Senior Frontend Engineer",
+    "location": "Tokyo, Japan",
+    "country": "Japan",
+    "logo": "/media/hennge_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hevy-lead-react-native-engineer-spain-ie2f",
+    "company": "Hevy",
+    "position": "Lead React Native Engineer",
+    "location": "Spain",
+    "country": "Spain",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "housinganywhere-product-design-lead-rotterdam-netherlands-f512",
+    "company": "HousingAnywhere",
+    "position": "Product Design Lead",
+    "location": "Rotterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/housinganywhere_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "infineon-technologies-embedded-software-engineer-automotive-cork-ireland-17ut",
+    "company": "Infineon Technologies",
+    "position": "Embedded Software Engineer - Automotive",
+    "location": "Cork, Ireland 🇮🇪",
+    "country": "Ireland 🇮🇪",
+    "logo": "/media/infineon_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "infineon-technologies-verification-engineer-chip-design-cork-ireland-29yk",
+    "company": "Infineon Technologies",
+    "position": "Verification Engineer - Chip Design",
+    "location": "Cork, Ireland 🇮🇪",
+    "country": "Ireland 🇮🇪",
+    "logo": "/media/infineon_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "infosys-cloud-solutions-architect-aws-azure-frankfurt-germany-ujiy",
+    "company": "Infosys",
+    "position": "Cloud Solutions Architect (AWS/Azure)",
+    "location": "Frankfurt, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/infosys_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "infosys-devops-engineer-kubernetes-ci-cd-amsterdam-netherlands-fd25",
+    "company": "Infosys",
+    "position": "DevOps Engineer - Kubernetes & CI/CD",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/infosys_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "jetbrains-senior-software-developer-intellij-ai-berlin-germany-i2so",
+    "company": "JetBrains",
+    "position": "Senior Software Developer (IntelliJ AI)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/jetbrains_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "jetbrains-senior-software-engineer-infrastructure-toolbox-app-berlin-germany-zdxg",
+    "company": "JetBrains",
+    "position": "Senior Software Engineer - Infrastructure (Toolbox App)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/jetbrains_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "jetbrains-senior-staff-software-developer-kotlin-multiplatform-tooling-munich-ge-9tqu",
+    "company": "JetBrains",
+    "position": "Senior/Staff Software Developer - Kotlin Multiplatform Tooling",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/jetbrains_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "jndsolutions-network-tester-new-jersey-usa-to7m",
+    "company": "jndsolutions",
+    "position": "Network Tester",
+    "location": "New Jersey, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/jndsolutions_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "jucr-senior-embedded-engineer-berlin-germany-aq54",
+    "company": "JUCR",
+    "position": "Senior Embedded Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/jucr_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "jucr-senior-front-end-engineer-berlin-germany-9w8p",
+    "company": "JUCR",
+    "position": "Senior Front end Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/jucr_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "jucr-staff-electrical-engineer-berlin-germany-xp84",
+    "company": "JUCR",
+    "position": "Staff Electrical Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/jucr_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "juniper-aged-care-registered-nurse-visa-sponsorship-available-kimberley-region-b-jg36",
+    "company": "Juniper Aged Care",
+    "position": "Registered Nurse (Visa Sponsorship Available) - Kimberley Region",
+    "location": "Broome, Western australia, Australia",
+    "country": "Australia",
+    "logo": "/media/juniper_aged_care_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "justdice-senior-bi-analyst-f-m-d-hamburg-germany-8fii",
+    "company": "justDice",
+    "position": "Senior BI Analyst (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/justdice_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "justdice-tech-lead-devops-and-backend-services-f-m-d-hamburg-germany-sdrv",
+    "company": "justDice",
+    "position": "Tech Lead – Devops and Backend Services (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/justdice_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "justdice-ui-ux-designer-f-m-d-hamburg-germany-u9z2",
+    "company": "justDice",
+    "position": "UI/UX Designer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/justdice_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "justplay-gmbh-senior-finance-controller-all-genders-berlin-hybrid-1viu",
+    "company": "JustPlay GmbH",
+    "position": "(Senior) Finance Controller (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "justtrack-qa-engineer-f-m-d-hamburg-germany-utqd",
+    "company": "justtrack",
+    "position": "QA Engineer (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/justtrack_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-c-c-software-developer-m-f-x-kiel-germany-ow2a",
+    "company": "K-tronik GmbH",
+    "position": "C/C++ Software Developer (m/f/x)",
+    "location": "Kiel, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-cloud-developer-m-f-x-backend-kiel-germany-6gda",
+    "company": "K-tronik GmbH",
+    "position": "Cloud Developer (m/f/x) - Backend",
+    "location": "Kiel, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-development-engineer-m-f-d-aerospace-electronics-lindau-germany-ssbp",
+    "company": "K-tronik GmbH",
+    "position": "Development Engineer (m/f/d) Aerospace Electronics",
+    "location": "Lindau, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-hardware-developer-m-f-x-aerospace-dresden-germany-fv70",
+    "company": "K-tronik GmbH",
+    "position": "Hardware Developer (m/f/x) Aerospace",
+    "location": "Dresden, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-project-manager-m-f-x-aerospace-kiel-germany-23sk",
+    "company": "K-tronik GmbH",
+    "position": "Project Manager (m/f/x) Aerospace",
+    "location": "Kiel, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-software-developer-navigation-m-f-x-kiel-germany-f34t",
+    "company": "K-tronik GmbH",
+    "position": "Software Developer Navigation (m/f/x)",
+    "location": "Kiel, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-system-engineer-m-f-x-aerospace-berlingen-germany-ylpa",
+    "company": "K-tronik GmbH",
+    "position": "System Engineer (m/f/x) Aerospace",
+    "location": "Überlingen, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-test-automation-engineer-m-f-d-kiel-germany-2gq2",
+    "company": "K-tronik GmbH",
+    "position": "Test Automation Engineer (m/f/d)",
+    "location": "Kiel, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-test-engineer-m-f-x-battery-systems-dresden-germany-qixl",
+    "company": "K-tronik GmbH",
+    "position": "Test Engineer (m/f/x) Battery Systems",
+    "location": "Dresden, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "k-tronik-gmbh-test-engineer-propulsion-f-m-d-kiel-germany-22ej",
+    "company": "K-tronik GmbH",
+    "position": "Test Engineer - Propulsion (f/m/d)",
+    "location": "Kiel, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/k_tronik_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kernel-engineering-manager-london-a50o",
+    "company": "Kernel",
+    "position": "Engineering Manager",
+    "location": "London",
+    "country": "London",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kernel-senior-product-engineer-london-5hfc",
+    "company": "Kernel",
+    "position": "Senior Product Engineer",
+    "location": "London",
+    "country": "London",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "keywords-studios-lead-environment-artist-uk-liverpool-united-kingdom-p1x5",
+    "company": "Keywords Studios",
+    "position": "Lead Environment Artist- UK",
+    "location": "Liverpool, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/keywordsstudios_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-data-scientist-san-francisco-usa-3bnn",
+    "company": "Kikoff",
+    "position": "Data Scientist",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-product-engineering-manager-san-francisco-usa-t5le",
+    "company": "Kikoff",
+    "position": "Product Engineering Manager",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-senior-communications-manager-san-francisco-usa-1s42",
+    "company": "Kikoff",
+    "position": "Senior Communications Manager",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-senior-software-engineer-backend-san-francisco-usa-f9fn",
+    "company": "Kikoff",
+    "position": "Senior Software Engineer - Backend",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-senior-software-engineer-frontend-san-francisco-usa-f8hn",
+    "company": "Kikoff",
+    "position": "Senior Software Engineer - Frontend",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-senior-software-engineer-full-stack-san-francisco-usa-a5oo",
+    "company": "Kikoff",
+    "position": "Senior Software Engineer - Full Stack",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-software-engineer-backend-san-francisco-usa-788s",
+    "company": "Kikoff",
+    "position": "Software Engineer - Backend",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-software-engineer-mobile-san-francisco-usa-m4qk",
+    "company": "Kikoff",
+    "position": "Software Engineer - Mobile",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kikoff-software-engineer-mobile-san-francisco-usa-zcik",
+    "company": "Kikoff",
+    "position": "Software Engineer - Mobile",
+    "location": "San Francisco, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/getkikoff_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "kolibri-games-senior-game-designer-f-m-d-berlin-germany-pdd3",
+    "company": "Kolibri Games",
+    "position": "(Senior) Game Designer (f/m/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/kolibri_games_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "langham-recruitment-senior-fpga-network-engineer-london-united-kingdom-u39x",
+    "company": "Langham Recruitment",
+    "position": "Senior FPGA Network Engineer",
+    "location": "London , United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/langham_recruitment_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "lgg-advisors-ai-engineer-porto-portugal-hzbk",
+    "company": "LGG Advisors",
+    "position": "AI Engineer",
+    "location": "Porto, Portugal",
+    "country": "Portugal",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "lithe-consulting-ltd-java-developer-macclesfield-united-kingdom-rxe0",
+    "company": "Lithe Consulting Ltd",
+    "position": "Java Developer",
+    "location": "Macclesfield, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/lithe_transformation_logo.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "lithe-consulting-ltd-net-developer-macclesfield-united-kingdom-1l47",
+    "company": "Lithe Consulting Ltd",
+    "position": ".NET Developer",
+    "location": "Macclesfield, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/lithe_transformation_logo.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "lovable-stockholm-london-in-person-full-stack-frontend-backend-infra-design-and--m2xy",
+    "company": "lovable",
+    "position": "stockholm, london (in-person)",
+    "location": "full-stack, frontend, backend, infra design, and ai researchwe sponsor visas and have very generous relocation packages.lovable is building an agentic technical co-founder, we are the best way for non-technical people go from idea to a real software business with paying users. we need the best engineers in the world to join us and will compensate you accordingly.learn more at: https:&#x2F;&#x2F;lovable.dev&#x2F;careers,",
+    "country": "",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "marble-co-founder-cto-construction-robotics-noordholland-netherlands-j3bz",
+    "company": "Marble",
+    "position": "Co-Founder, CTO (Construction Robotics)",
+    "location": "Noordholland, Netherlands",
+    "country": "Netherlands",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "medical-jobs-australia-cardiac-cath-lab-nurses-permanent-role-qld-sponsorship-av-o9t7",
+    "company": "Medical Jobs Australia",
+    "position": "Cardiac Cath Lab Nurses - Permanent Role QLD - Sponsorship Available!",
+    "location": "Launceston, Tasmania, Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "miro-graduate-software-engineer-berlin-germany-ilqj",
+    "company": "Miro",
+    "position": "Graduate Software Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/miro_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "miro-ios-engineer-mobile-platform-amsterdam-netherlands-i80w",
+    "company": "Miro",
+    "position": "iOS Engineer - Mobile Platform",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/miro_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "miro-senior-software-engineer-real-time-collaboration-amsterdam-netherlands-abra",
+    "company": "Miro",
+    "position": "Senior Software Engineer - Real-time Collaboration",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/miro_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mistral-ai-ai-scientist-paris-london-paris-london-8du7",
+    "company": "Mistral AI",
+    "position": "AI Scientist - Paris/London",
+    "location": "Paris 🇫🇷 / London 🇬🇧",
+    "country": "Paris 🇫🇷 / London 🇬🇧",
+    "logo": "/media/mistralai_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mistral-ai-applied-ai-engineer-deployment-europe-paris-paris-france-o3e5",
+    "company": "Mistral AI",
+    "position": "Applied AI Engineer, Deployment, Europe - Paris",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/mistralai_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mistral-ai-applied-ai-engineer-use-case-emea-singapore-paris-london-singapore-tw36",
+    "company": "Mistral AI",
+    "position": "Applied AI Engineer, Use-case - EMEA, Singapore",
+    "location": "Paris 🇫🇷 / London 🇬🇧 / Singapore",
+    "country": "Paris 🇫🇷 / London 🇬🇧 / Singapore",
+    "logo": "/media/mistralai_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mistral-ai-research-engineer-palo-alto-palo-alto-usa-6vyg",
+    "company": "Mistral AI",
+    "position": "Research Engineer - Palo Alto",
+    "location": "Palo Alto, USA 🇺🇸",
+    "country": "USA 🇺🇸",
+    "logo": "/media/mistralai_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mistral-ai-research-engineer-paris-london-paris-london-bp23",
+    "company": "Mistral AI",
+    "position": "Research Engineer - Paris/London",
+    "location": "Paris 🇫🇷 / London 🇬🇧",
+    "country": "Paris 🇫🇷 / London 🇬🇧",
+    "logo": "/media/mistralai_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mistral-ai-software-engineer-security-paris-france-p1p6",
+    "company": "Mistral AI",
+    "position": "Software Engineer, Security",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/mistralai_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mistral-ai-technical-program-manager-engineering-paris-france-kliy",
+    "company": "Mistral AI",
+    "position": "Technical Program Manager, Engineering",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/mistralai_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mode-recruitment-senior-php-developer-munich-germany-c2js",
+    "company": "MODE Recruitment",
+    "position": "Senior PHP Developer",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/moderecruitmentltd_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mode-recruitment-senior-system-administrator-frankfurt-germany-c2kd",
+    "company": "MODE Recruitment",
+    "position": "Senior System Administrator",
+    "location": "Frankfurt, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/moderecruitmentltd_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mode-recruitment-senior-system-engineer-frankfurt-germany-c2kf",
+    "company": "MODE Recruitment",
+    "position": "Senior System Engineer",
+    "location": "Frankfurt, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/moderecruitmentltd_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mollie-full-stack-engineer-relocation-within-eu-lisbon-portugal-rau3",
+    "company": "Mollie",
+    "position": "Full Stack Engineer (Relocation within EU)",
+    "location": "Lisbon, Portugal 🇵🇹",
+    "country": "Portugal 🇵🇹",
+    "logo": "/media/mollie_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "mollie-full-stack-engineer-wordpress-amsterdam-netherlands-nw46",
+    "company": "Mollie",
+    "position": "Full Stack Engineer (WordPress)",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/mollie_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-analytics-engineering-manager-fincrime-cardiff-gmfn",
+    "company": "Monzo",
+    "position": "Analytics Engineering Manager, FinCrime",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-android-engineer-london-uk-lh4o",
+    "company": "Monzo",
+    "position": "Android Engineer",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-backend-engineer-london-uk-6y16",
+    "company": "Monzo",
+    "position": "Backend Engineer",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-data-science-manager-london-uk-4lsw",
+    "company": "Monzo",
+    "position": "Data Science Manager",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-director-of-engineering-security-london-uk-6qqz",
+    "company": "Monzo",
+    "position": "Director of Engineering, Security",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-director-of-product-design-cardiff-4r97",
+    "company": "Monzo",
+    "position": "Director of Product Design",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-engineering-director-eu-cardiff-zhbn",
+    "company": "Monzo",
+    "position": "Engineering Director, EU",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-lead-credit-analyst-fin-health-london-uk-6r6w",
+    "company": "Monzo",
+    "position": "Lead Credit Analyst, Fin Health",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-lead-product-designer-cardiff-k1v7",
+    "company": "Monzo",
+    "position": "Lead Product Designer",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-lead-product-designer-growth-cardiff-iv37",
+    "company": "Monzo",
+    "position": "Lead Product Designer, Growth",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-senior-android-engineer-london-uk-xir5",
+    "company": "Monzo",
+    "position": "Senior Android Engineer",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-senior-backend-engineer-london-uk-6ksv",
+    "company": "Monzo",
+    "position": "Senior Backend Engineer",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-senior-decision-scientist-london-uk-6r6v",
+    "company": "Monzo",
+    "position": "Senior Decision Scientist",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-senior-engineering-manager-cardiff-7dgp",
+    "company": "Monzo",
+    "position": "Senior Engineering Manager",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-senior-financial-crime-investigator-business-banking-rdzz",
+    "company": "Monzo",
+    "position": "Senior Financial Crime Investigator - Business Banking",
+    "location": "",
+    "country": "",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-senior-ios-engineer-london-uk-xinf",
+    "company": "Monzo",
+    "position": "Senior iOS Engineer",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-senior-machine-learning-manager-borrowing-cardiff-ako2",
+    "company": "Monzo",
+    "position": "Senior Machine Learning Manager, Borrowing",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-senior-product-marketing-manager-business-banking-cardiff-yxuz",
+    "company": "Monzo",
+    "position": "Senior Product Marketing Manager, Business Banking",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-staff-backend-engineer-business-banking-london-uk-3nax",
+    "company": "Monzo",
+    "position": "Staff Backend Engineer - Business Banking",
+    "location": "London , UK 🇬🇧",
+    "country": "UK 🇬🇧",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "monzo-staff-product-designer-cardiff-uo9r",
+    "company": "Monzo",
+    "position": "Staff Product Designer",
+    "location": "Cardiff",
+    "country": "Cardiff",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "multiply-python-sql-software-engineer-on-site-m3ka",
+    "company": "Multiply",
+    "position": "Python + SQL Software Engineer",
+    "location": "On-site",
+    "country": "On-site",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "multiverse-computing-business-development-manager-san-sebastian-spain-iobc",
+    "company": "Multiverse Computing",
+    "position": "Business Development Manager",
+    "location": "SAN SEBASTIAN, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/multiversecomputing_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "multiverse-computing-data-scientist-san-sebastian-spain-se0h",
+    "company": "Multiverse Computing",
+    "position": "Data Scientist",
+    "location": "SAN SEBASTIAN, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/multiversecomputing_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "multiverse-computing-machine-learning-engineer-san-sebastian-spain-lzbk",
+    "company": "Multiverse Computing",
+    "position": "Machine Learning Engineer",
+    "location": "SAN SEBASTIAN, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/multiversecomputing_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "multiverse-computing-senior-mlops-engineer-training-inference-san-sebastian-spai-735r",
+    "company": "Multiverse Computing",
+    "position": "Senior MLOps Engineer (Training & Inference)",
+    "location": "San Sebastian, Spain",
+    "country": "Spain",
+    "logo": "/media/multiversecomputing_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "murrumbidgee-local-health-district-youth-mental-health-clinician-charles-sturt-u-68ox",
+    "company": "Murrumbidgee Local Health District",
+    "position": "Youth Mental Health Clinician",
+    "location": "Charles sturt university, New south wales, Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "my-australian-career-head-of-junior-school-years-k-4-sydney-australia-1a3s",
+    "company": "My Australian Career",
+    "position": "Head of Junior School (Years K-4)",
+    "location": "SYDNEY, Australia 🇦🇺",
+    "country": "Australia 🇦🇺",
+    "logo": "/media/myac_logo.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "n26-esg-analyst-berlin-germany-3i98",
+    "company": "N26",
+    "position": "ESG Analyst",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "n26-frontend-engineer-web-platform-berlin-weg0",
+    "company": "N26",
+    "position": "Frontend Engineer - Web Platform",
+    "location": "Berlin, 🇩🇪",
+    "country": "🇩🇪",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "n26-information-security-controls-manager-cloud-amp-ai-governance-berlin-germany-wfq7",
+    "company": "N26",
+    "position": "Information Security Controls Manager - Cloud &amp; AI Governance",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "n26-senior-site-reliability-engineer-software-logistics-berlin-germany-ph2s",
+    "company": "N26",
+    "position": "Senior Site Reliability Engineer - Software Logistics",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "n26-strategy-amp-operations-manager-acquire-berlin-germany-bgs9",
+    "company": "N26",
+    "position": "Strategy &amp; Operations Manager - Acquire",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "n26-team-lead-risk-icaap-ilaap-pillar-1-berlin-germany-ibom",
+    "company": "N26",
+    "position": "Team Lead Risk - ICAAP / ILAAP (Pillar 1)",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "navvis-lead-software-engineer-developer-experience-f-m-d-munich-germany-h35h",
+    "company": "NavVis",
+    "position": "Lead Software Engineer - Developer Experience (F/M/D)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/navvis_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "navvis-lead-software-engineer-full-stack-f-m-d-munich-germany-sl7q",
+    "company": "NavVis",
+    "position": "Lead Software Engineer, Full-stack (F/M/D)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/navvis_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "noon-principal-frontend-engineer-react-react-native-london-united-kingdom-lf5g",
+    "company": "noon",
+    "position": "Principal Frontend Engineer (React/React Native)",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/noon.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "noon-senior-software-engineer-london-united-kingdom-7lfm",
+    "company": "noon",
+    "position": "Senior Software Engineer",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/noon.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "nordea-senior-full-stack-developer-helsinki-finland-lk9w",
+    "company": "Nordea",
+    "position": "Senior Full Stack Developer",
+    "location": "Helsinki, Finland 🇫🇮",
+    "country": "Finland 🇫🇮",
+    "logo": "/media/nordea_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "nordea-software-developer-financial-software-engineering-helsinki-finland-colc",
+    "company": "Nordea",
+    "position": "Software Developer - Financial Software Engineering",
+    "location": "Helsinki, Finland 🇫🇮",
+    "country": "Finland 🇫🇮",
+    "logo": "/media/nordea_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "openai-senior-software-engineer-backend-london-united-kingdom-igva",
+    "company": "OpenAI",
+    "position": "Senior Software Engineer - Backend",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/openai_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-category-manager-hardware-amsterdam-north-holland-netherlands-jwtd",
+    "company": "Optiver",
+    "position": "Category Manager - Hardware",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-fpga-engineer-amsterdam-netherlands-x591",
+    "company": "Optiver",
+    "position": "FPGA Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-graduate-software-engineer-amsterdam-north-holland-netherlands-3qqp",
+    "company": "Optiver",
+    "position": "Graduate Software Engineer",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-head-amsterdam-noordholland-netherlands-tx7v",
+    "company": "Optiver",
+    "position": "Head",
+    "location": "Amsterdam, Noordholland, Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-hr-data-analyst-amsterdam-netherlands-pav9",
+    "company": "Optiver",
+    "position": "HR Data Analyst",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-linux-systems-engineer-amsterdam-netherlands-9zrz",
+    "company": "Optiver",
+    "position": "Linux Systems Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-network-engineer-low-latency-amsterdam-netherlands-32g0",
+    "company": "Optiver",
+    "position": "Network Engineer – Low Latency",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-powershell-developer-amsterdam-netherlands-igdh",
+    "company": "Optiver",
+    "position": "PowerShell Developer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-production-engineer-amsterdam-netherlands-4fdo",
+    "company": "Optiver",
+    "position": "Production Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-production-engineer-amsterdam-netherlands-7vop",
+    "company": "Optiver",
+    "position": "Production Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-senior-network-engineer-amsterdam-netherlands-7ar0",
+    "company": "Optiver",
+    "position": "Senior Network Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-senior-software-engineer-amsterdam-netherlands-2i6h",
+    "company": "Optiver",
+    "position": "Senior Software Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-senior-software-engineer-python-amsterdam-netherlands-hsho",
+    "company": "Optiver",
+    "position": "Senior Software Engineer – Python",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-site-reliability-engineer-amsterdam-netherlands-iycq",
+    "company": "Optiver",
+    "position": "Site Reliability Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-software-engineer-automated-trading-systems-amsterdam-north-holland-neth-7k6z",
+    "company": "Optiver",
+    "position": "Software Engineer - Automated Trading Systems",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-systems-engineer-amsterdam-netherlands-n2l4",
+    "company": "Optiver",
+    "position": "Systems Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-tech-lead-data-systems-amsterdam-netherlands-n69p",
+    "company": "Optiver",
+    "position": "Tech Lead – Data Systems",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "optiver-windows-infrastructure-software-engineer-amsterdam-netherlands-67i2",
+    "company": "Optiver",
+    "position": "Windows Infrastructure – Software Engineer",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "ovhcloud-senior-software-developer-golang-roubaix-france-t7wv",
+    "company": "OVHcloud",
+    "position": "Senior Software Developer - Golang",
+    "location": "Roubaix, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/ovhcloud_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "oxa-c-software-engineer-safety-path-oxford-united-kingdom-lpgt",
+    "company": "Oxa",
+    "position": "C++ Software Engineer (Safety Path)",
+    "location": "Oxford, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/oxauniversalautonomy_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "oxa-senior-data-engineer-reasoning-ml-oxford-united-kingdom-dqxz",
+    "company": "Oxa",
+    "position": "Senior Data Engineer (Reasoning ML)",
+    "location": "Oxford, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/oxauniversalautonomy_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "oxa-senior-engineer-controls-and-vehicle-integration-oxford-united-kingdom-nrau",
+    "company": "Oxa",
+    "position": "Senior Engineer (Controls and Vehicle Integration)",
+    "location": "Oxford, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/oxauniversalautonomy_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "oxa-senior-software-engineer-safety-path-oxford-united-kingdom-te2a",
+    "company": "Oxa",
+    "position": "Senior Software Engineer (Safety Path)",
+    "location": "Oxford, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/oxauniversalautonomy_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "oxa-senior-software-engineer-trajectory-planning-oxford-united-kingdom-lax5",
+    "company": "Oxa",
+    "position": "Senior Software Engineer (Trajectory Planning)",
+    "location": "Oxford, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/oxauniversalautonomy_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "oxa-sensor-engineer-oxford-united-kingdom-9nqa",
+    "company": "Oxa",
+    "position": "Sensor Engineer",
+    "location": "Oxford, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/oxauniversalautonomy_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "oxa-solutions-engineer-oxford-united-kingdom-mh8q",
+    "company": "Oxa",
+    "position": "Solutions Engineer",
+    "location": "Oxford, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/oxauniversalautonomy_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "payhawk-full-stack-ai-engineer-sofia-bulgaria-6wi3",
+    "company": "Payhawk",
+    "position": "Full-Stack AI Engineer",
+    "location": "Sofia, Bulgaria 🇧🇬",
+    "country": "Bulgaria 🇧🇬",
+    "logo": "/media/payhawk_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "payhawk-senior-software-engineer-sofia-bulgaria-qa29",
+    "company": "Payhawk",
+    "position": "Senior Software Engineer",
+    "location": "Sofia, Bulgaria 🇧🇬",
+    "country": "Bulgaria 🇧🇬",
+    "logo": "/media/payhawk_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "paypay-automation-qa-engineer-japan-gant",
+    "company": "PayPay",
+    "position": "Automation QA Engineer",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "paypay-backend-engineer-tokyo-japan-pbkm",
+    "company": "PayPay",
+    "position": "Backend Engineer",
+    "location": "Tokyo, Japan",
+    "country": "Japan",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "paypay-card-automation-qa-engineer-japan-e870",
+    "company": "PayPay Card",
+    "position": "Automation QA Engineer",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "paypay-card-backend-engineer-japan-7f2f",
+    "company": "PayPay Card",
+    "position": "Backend Engineer",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "paypay-card-platform-engineer-japan-8gp6",
+    "company": "PayPay Card",
+    "position": "Platform Engineer",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "paypay-card-senior-frontend-engineer-japan-56fn",
+    "company": "PayPay Card",
+    "position": "Senior Frontend Engineer",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "/media/paypay_card_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "paypay-principal-software-engineer-japan-yjrp",
+    "company": "PayPay",
+    "position": "Principal Software Engineer",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "/media/paypay_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "paypay-senior-product-manager-japan-eh3m",
+    "company": "PayPay",
+    "position": "Senior Product Manager",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "personio-frontend-engineer-platform-madrid-spain-6hzy",
+    "company": "Personio",
+    "position": "Frontend Engineer - Platform",
+    "location": "Madrid, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/personio_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "personio-senior-backend-engineer-core-hr-munich-germany-dzut",
+    "company": "Personio",
+    "position": "Senior Backend Engineer - Core HR",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/personio_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "personio-senior-backend-engineer-m-f-d-munich-germany-7mgd",
+    "company": "Personio",
+    "position": "Senior Backend Engineer (m/f/d)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/personio_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "personio-senior-mlops-engineer-berlin-germany-h5yr",
+    "company": "Personio",
+    "position": "Senior MLOps Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/personio_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "personio-staff-frontend-engineer-m-f-d-munich-germany-3qx1",
+    "company": "Personio",
+    "position": "Staff Frontend Engineer (m/f/d)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/personio_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "picnic-senior-software-engineer-warehouse-systems-netherlands-vsxk",
+    "company": "Picnic",
+    "position": "Senior Software Engineer - Warehouse Systems",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "picnic-software-engineer-consumer-products-netherlands-o6c8",
+    "company": "Picnic",
+    "position": "Software Engineer - Consumer Products",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "playson-system-administrator-service-desk-bratislava-slovakia-pytk",
+    "company": "Playson",
+    "position": "System Administrator / Service Desk",
+    "location": "Bratislava, Slovakia",
+    "country": "Slovakia",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "pleo-senior-fullstack-engineer-copenhagen-denmark-cs59",
+    "company": "Pleo",
+    "position": "Senior Fullstack Engineer",
+    "location": "Copenhagen, Denmark 🇩🇰",
+    "country": "Denmark 🇩🇰",
+    "logo": "/media/pleo_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "prior-labs-berlin-freiburg-nyc-onsite-fu0z",
+    "company": "Prior Labs",
+    "position": "Berlin, Freiburg, NYC",
+    "location": "ONSITE",
+    "country": "ONSITE",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "profitap-front-end-software-engineer-eindhoven-netherlands-to3g",
+    "company": "Profitap",
+    "position": "Front-End Software Engineer",
+    "location": "Eindhoven, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/profitap_international_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "profitap-qa-engineer-eindhoven-netherlands-cpm9",
+    "company": "Profitap",
+    "position": "QA Engineer",
+    "location": "Eindhoven, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/profitap_international_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "project-a-ventures-product-designer-m-f-d-berlin-germany-uigz",
+    "company": "Project A Ventures",
+    "position": "Product Designer (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/project_a_ventures_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "project-a-ventures-senior-data-analyst-project-a-m-f-d-berlin-germany-m1pg",
+    "company": "Project A Ventures",
+    "position": "(Senior) Data Analyst - Project A (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/project_a_ventures_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "qonto-staff-data-platform-engineer-barcelona-spain-qbmg",
+    "company": "Qonto",
+    "position": "Staff Data Platform Engineer",
+    "location": "Barcelona, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/qonto_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "qualcomm-senior-software-engineer-qualcomm-xr-labs-europe-amsterdam-netherlands-j7gw",
+    "company": "Qualcomm",
+    "position": "Senior Software Engineer - Qualcomm XR labs Europe",
+    "location": "Amsterdam, Netherlands 🇳🇱",
+    "country": "Netherlands 🇳🇱",
+    "logo": "/media/qualcomm_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "quantco-software-engineer-berlin-germany-dtev",
+    "company": "QuantCo",
+    "position": "Software Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/quantco_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-backend-software-engineer-m-f-d-berlin-germany-qdgl",
+    "company": "raisin",
+    "position": "Backend Software Engineer (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-data-engineer-m-f-d-berlin-germany-utxj",
+    "company": "raisin",
+    "position": "Data Engineer (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-engineering-lead-growth-m-f-d-berlin-germany-gvfa",
+    "company": "raisin",
+    "position": "Engineering Lead – Growth (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-engineering-lead-mobile-m-f-d-berlin-germany-nn5d",
+    "company": "raisin",
+    "position": "Engineering Lead – Mobile (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-junior-product-manager-m-f-d-berlin-germany-erfv",
+    "company": "raisin",
+    "position": "(Junior) Product Manager (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-junior-product-manager-m-f-d-berlin-germany-lwam",
+    "company": "raisin",
+    "position": "(Junior) Product Manager (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-product-manager-accounting-payments-m-f-d-berlin-germany-17hs",
+    "company": "raisin",
+    "position": "Product Manager- Accounting & Payments (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-product-manager-revenue-team-m-f-d-berlin-germany-liuk",
+    "company": "raisin",
+    "position": "Product Manager - Revenue Team (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-security-operations-center-soc-lead-m-f-d-berlin-germany-2eag",
+    "company": "raisin",
+    "position": "Security Operations Center (SOC) Lead (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-senior-backend-software-engineer-m-f-d-berlin-germany-sar6",
+    "company": "raisin",
+    "position": "Senior Backend Software Engineer (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-senior-backend-software-engineer-m-f-d-berlin-germany-sdda",
+    "company": "raisin",
+    "position": "Senior Backend Software Engineer (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-senior-frontend-engineer-m-f-d-berlin-germany-x1wo",
+    "company": "raisin",
+    "position": "(Senior) Frontend Engineer (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-senior-platform-engineer-m-f-d-berlin-germany-oxu7",
+    "company": "raisin",
+    "position": "(Senior) Platform Engineer (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-senior-software-engineer-frontend-m-f-d-berlin-germany-e9pu",
+    "company": "raisin",
+    "position": "(Senior) Software Engineer (Frontend) (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "raisin-soc-analyst-m-f-d-berlin-germany-2i6j",
+    "company": "raisin",
+    "position": "SOC Analyst (m/f/d)",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/raisinbank_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "revel-mechanical-engineer-wearables-prague-prague-czechia-mmsb",
+    "company": "REVEL",
+    "position": "Mechanical Engineer, Wearables",
+    "location": "Prague, Prague, Czechia",
+    "country": "Czechia",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "richard-yu-client-success-coach-csm-remote-bg98",
+    "company": "Richard Yu",
+    "position": "Client Success Coach (CSM)",
+    "location": "Remote",
+    "country": "Remote",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "robin-ai-senior-machine-learning-engineer-london-united-kingdom-8htx",
+    "company": "Robin AI",
+    "position": "Senior Machine Learning Engineer",
+    "location": "London , United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/robinai_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "robin-ai-staff-machine-learning-engineer-london-united-kingdom-43xj",
+    "company": "Robin AI",
+    "position": "Staff Machine Learning Engineer",
+    "location": "London , United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/robinai_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "ryanair-b2-licensed-engineer-uk-visa-sponsorship-available-manchester-united-kin-ktd8",
+    "company": "Ryanair",
+    "position": "B2 Licensed Engineer - UK Visa Sponsorship Available",
+    "location": "Manchester, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/ryanair_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sap-full-stack-developer-ai-machine-learning-berlin-germany-7vjl",
+    "company": "SAP",
+    "position": "Full-Stack Developer - AI & Machine Learning",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/sap_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sap-senior-cloud-engineer-btp-walldorf-germany-dw2h",
+    "company": "SAP",
+    "position": "Senior Cloud Engineer - BTP",
+    "location": "Walldorf, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/sap_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "seliuk-ltd-senior-software-engineer-c-c-python-munich-germany-1ogy",
+    "company": "SELIUK LTD",
+    "position": "Senior Software Engineer (C++, C, Python)",
+    "location": "Munich, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/seliuk_ltd_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "shapr3d-senior-software-engineer-backend-budapest-hungary-s9wt",
+    "company": "Shapr3d",
+    "position": "Senior Software Engineer - Backend",
+    "location": "Budapest, Hungary 🇭🇺",
+    "country": "Hungary 🇭🇺",
+    "logo": "/media/shapr3d_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "spotify-backend-engineer-music-intelligence-stockholm-sweden-mb6o",
+    "company": "Spotify",
+    "position": "Backend Engineer - Music Intelligence",
+    "location": "Stockholm, Sweden 🇸🇪",
+    "country": "Sweden 🇸🇪",
+    "logo": "/media/spotify_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "spotify-engineering-manager-experimentation-london-igjq",
+    "company": "Spotify",
+    "position": "Engineering Manager - Experimentation",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/spotify_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "spotify-fullstack-engineer-subscriptions-london-dibp",
+    "company": "Spotify",
+    "position": "Fullstack Engineer - Subscriptions",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/spotify_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "spotify-senior-android-engineer-podcast-experience-london-united-kingdom-jzgu",
+    "company": "Spotify",
+    "position": "Senior Android Engineer - Podcast Experience",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/spotify_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "spotify-senior-product-quality-analyst-ai-voice-london-uon1",
+    "company": "Spotify",
+    "position": "Senior Product Quality Analyst - AI Voice",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/spotify_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "spotify-staff-machine-learning-engineer-recommendation-systems-stockholm-y77j",
+    "company": "Spotify",
+    "position": "Staff Machine Learning Engineer - Recommendation Systems",
+    "location": "Stockholm, 🇸🇪",
+    "country": "🇸🇪",
+    "logo": "/media/spotify_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "statista-bi-analyst-finance-m-w-d-hamburg-germany-pm9w",
+    "company": "Statista",
+    "position": "BI-Analyst - Finance (m/w/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/Statista_logo.svg.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "statista-business-development-manager-global-hospital-ratings-hamburg-germany-p9jd",
+    "company": "Statista",
+    "position": "Business Development Manager - Global Hospital Ratings",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/Statista_logo.svg.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "statista-fullstack-software-engineer-opensearch-m-f-d-hamburg-germany-lull",
+    "company": "Statista",
+    "position": "Fullstack Software Engineer – OpenSearch (m/f/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/Statista_logo.svg.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "statista-quality-assurance-engineer-m-f-d-hamburg-germany-uz6r",
+    "company": "Statista",
+    "position": "Quality Assurance Engineer (m/f/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/Statista_logo.svg.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "statista-senior-backend-engineer-m-f-d-hamburg-germany-rkkv",
+    "company": "Statista",
+    "position": "(Senior) Backend Engineer (m/f/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/Statista_logo.svg.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "statista-senior-backend-engineer-m-f-d-php-symfony-specialist-hamburg-germany-ablm",
+    "company": "Statista",
+    "position": "(Senior) Backend Engineer (m/f/d) - PHP Symfony specialist",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/Statista_logo.svg.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "statista-senior-frontend-engineer-m-f-d-hamburg-germany-kaqn",
+    "company": "Statista",
+    "position": "(Senior) Frontend Engineer (m/f/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/Statista_logo.svg.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "statista-senior-ux-ui-designer-m-f-d-hamburg-germany-n1xk",
+    "company": "Statista",
+    "position": "(Senior) UX/UI Designer (m/f/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/Statista_logo.svg.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "stripe-account-executive-bridge-london-olbe",
+    "company": "Stripe",
+    "position": "Account Executive, Bridge",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/stripe_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "stripe-backend-engineer-connect-platform-london-united-kingdom-k829",
+    "company": "Stripe",
+    "position": "Backend Engineer, Connect Platform",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/stripe_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "stripe-backend-engineer-payment-methods-dublin-ireland-5ene",
+    "company": "Stripe",
+    "position": "Backend Engineer - Payment Methods",
+    "location": "Dublin, Ireland 🇮🇪",
+    "country": "Ireland 🇮🇪",
+    "logo": "/media/stripe_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "stripe-senior-software-engineer-payments-core-dublin-ireland-1zu2",
+    "company": "Stripe",
+    "position": "Senior Software Engineer, Payments Core",
+    "location": "Dublin, Ireland 🇮🇪",
+    "country": "Ireland 🇮🇪",
+    "logo": "/media/stripe_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "stripe-software-engineer-developer-productivity-dublin-ireland-dnsh",
+    "company": "Stripe",
+    "position": "Software Engineer - Developer Productivity",
+    "location": "Dublin, Ireland 🇮🇪",
+    "country": "Ireland 🇮🇪",
+    "logo": "/media/stripe_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-inbound-account-executive-dutch-market-london-england-united-kingdom-u90e",
+    "company": "SumUp",
+    "position": "Inbound Account Executive [Dutch Market]",
+    "location": "London, England, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-accounts-berlin-germany-ihj0",
+    "company": "SumUp",
+    "position": "Senior Backend Engineer - Accounts",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-global-bank-sofia-bulgaria-3olb",
+    "company": "sumup",
+    "position": "Senior Backend Engineer- Global Bank",
+    "location": "Sofia, Bulgaria",
+    "country": "Bulgaria",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-golang-vilnius-lithuania-ceds",
+    "company": "sumup",
+    "position": "Senior Backend Engineer (Golang)",
+    "location": "Vilnius, Lithuania",
+    "country": "Lithuania",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-london-hevz",
+    "company": "sumup",
+    "position": "Senior Backend Engineer",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-run-grow-dusseldorf-north-rhine-westphalia-germany-xi73",
+    "company": "SumUp",
+    "position": "Senior Backend Engineer - Run & Grow",
+    "location": "Dusseldorf, North Rhine-Westphalia, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-commercial-finance-business-partner-london-england-united-kingdom-x9rp",
+    "company": "SumUp",
+    "position": "Senior Commercial Finance Business Partner",
+    "location": "London, England, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-content-editorial-lead-london-st8n",
+    "company": "sumup",
+    "position": "Senior Content & Editorial Lead",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-crm-administrator-berlin-germany-xrnz",
+    "company": "SumUp",
+    "position": "Senior CRM Administrator",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-data-analyst-london-england-united-kingdom-iwqr",
+    "company": "SumUp",
+    "position": "Senior Data Analyst",
+    "location": "London, England, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-internal-auditor-london-england-united-kingdom-a09s",
+    "company": "SumUp",
+    "position": "Senior Internal Auditor",
+    "location": "London, England, United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sumup-senior-product-data-analyst-consumer-growth-london-yhtb",
+    "company": "sumup",
+    "position": "Senior Product Data Analyst- Consumer Growth",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sunday-gmbh-forward-deployed-engineer-hamburg-germany-y36c",
+    "company": "Sunday GmbH",
+    "position": "Forward Deployed Engineer",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/sunday_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "sunday-gmbh-media-communication-manager-f-m-d-hamburg-germany-xohf",
+    "company": "Sunday GmbH",
+    "position": "Media & Communication Manager (f/m/d)",
+    "location": "Hamburg, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/sunday_gmbh_logo.jpeg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "supercell-senior-server-engineer-helsinki-finland-89vy",
+    "company": "Supercell",
+    "position": "Senior Server Engineer",
+    "location": "Helsinki, Finland 🇫🇮",
+    "country": "Finland 🇫🇮",
+    "logo": "/media/supercell_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "supercell-senior-software-engineer-supercell-store-helsinki-finland-nl5v",
+    "company": "Supercell",
+    "position": "Senior Software Engineer, Supercell Store",
+    "location": "Helsinki, Finland 🇫🇮",
+    "country": "Finland 🇫🇮",
+    "logo": "/media/supercell_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "superhuman-software-engineer-full-stack-platform-team-berlin-germany-9qbh",
+    "company": "Superhuman",
+    "position": "Software Engineer, Full-Stack - Platform Team",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/superhuman_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "telus-digital-wellness-coach-dublin-ireland-gl76",
+    "company": "TELUS Digital",
+    "position": "Wellness Coach",
+    "location": "Dublin, Ireland 🇮🇪",
+    "country": "Ireland 🇮🇪",
+    "logo": "/media/telus_international_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "the-global-move-1000-curated-visa-sponsorship-and-remote-tech-jobs-paid-option-r-l75r",
+    "company": "The Global Move",
+    "position": "1000+ Curated Visa Sponsorship and Remote Tech Jobs (Paid Option)",
+    "location": "Remote",
+    "country": "Remote",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "trade-republic-backend-engineer-berlin-germany-l0kw",
+    "company": "Trade Republic",
+    "position": "Backend Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/trade_republic_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "trade-republic-data-engineer-berlin-germany-n162",
+    "company": "Trade Republic",
+    "position": "Data Engineer",
+    "location": "Berlin, Germany 🇩🇪",
+    "country": "Germany 🇩🇪",
+    "logo": "/media/trade_republic_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "travelperk-senior-software-engineer-barcelona-spain-4al5",
+    "company": "TravelPerk",
+    "position": "Senior Software Engineer",
+    "location": "Barcelona, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/travelperk_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "treat-health-full-stack-engineer-elixir-phoenix-liveview-react-helsinki-finland-eqwz",
+    "company": "Treat Health",
+    "position": "Full-stack Engineer (Elixir, Phoenix LiveView, React)",
+    "location": "Helsinki, Finland",
+    "country": "Finland",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "trustpilot-senior-software-engineer-copenhagen-denmark-ucir",
+    "company": "Trustpilot",
+    "position": "Senior Software Engineer",
+    "location": "Copenhagen, Denmark 🇩🇰",
+    "country": "Denmark 🇩🇰",
+    "logo": "/media/trustpilot_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "trustpilot-staff-engineer-backend-copenhagen-denmark-bzmd",
+    "company": "Trustpilot",
+    "position": "Staff Engineer (Backend)",
+    "location": "Copenhagen, Denmark 🇩🇰",
+    "country": "Denmark 🇩🇰",
+    "logo": "/media/trustpilot_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "typeform-backend-engineer-api-platform-barcelona-spain-53h8",
+    "company": "Typeform",
+    "position": "Backend Engineer - API Platform",
+    "location": "Barcelona, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/typeform_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "typeform-senior-full-stack-engineer-growth-barcelona-spain-689p",
+    "company": "Typeform",
+    "position": "Senior Full Stack Engineer - Growth",
+    "location": "Barcelona, Spain 🇪🇸",
+    "country": "Spain 🇪🇸",
+    "logo": "/media/typeform_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "ubisoft-senior-software-engineer-ai-applications-w-m-nb-paris-france-mnbf",
+    "company": "Ubisoft",
+    "position": "Senior Software Engineer - AI Applications (W/M/NB)",
+    "location": "Paris, France 🇫🇷",
+    "country": "France 🇫🇷",
+    "logo": "/media/ubisoft_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "universal-quantum-software-engineer-architect-haywards-heath-united-kingdom-4b2t",
+    "company": "Universal Quantum",
+    "position": "Software Engineer/Architect",
+    "location": "Haywards Heath, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/universal_quantum_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "welltech-head-of-growth-paid-social-cyprus-al59",
+    "company": "Welltech",
+    "position": "Head of Growth - Paid Social",
+    "location": "Cyprus",
+    "country": "Cyprus",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "welltech-head-of-product-payments-cyprus-u96a",
+    "company": "Welltech",
+    "position": "Head of Product, Payments",
+    "location": "Cyprus",
+    "country": "Cyprus",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "welltech-staff-security-engineer-cyprus-a2rr",
+    "company": "Welltech",
+    "position": "Staff Security Engineer",
+    "location": "Cyprus",
+    "country": "Cyprus",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "whatu-ora-clinical-specialist-mri-medical-radiation-technologist-auckland-new-ze-j9y7",
+    "company": "Whatu Ora",
+    "position": "Clinical Specialist - MRI Medical Radiation Technologist",
+    "location": "Auckland, New Zealnd 🇳🇿",
+    "country": "New Zealnd 🇳🇿",
+    "logo": "/media/adhb-logo.png",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "wise-senior-android-engineer-payments-london-united-kingdom-ezcr",
+    "company": "Wise",
+    "position": "Senior Android Engineer - Payments",
+    "location": "London, United Kingdom 🇬🇧",
+    "country": "United Kingdom 🇬🇧",
+    "logo": "/media/wise_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "wise-senior-software-engineer-i-europe-money-movement-tallinn-estonia-c0bu",
+    "company": "Wise",
+    "position": "Senior Software Engineer I - Europe Money Movement",
+    "location": "Tallinn, Estonia 🇪🇪",
+    "country": "Estonia 🇪🇪",
+    "logo": "/media/wise_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "wise-software-engineer-treasury-money-movements-tallinn-estonia-sddj",
+    "company": "Wise",
+    "position": "Software Engineer - Treasury Money Movements",
+    "location": "Tallinn, Estonia 🇪🇪",
+    "country": "Estonia 🇪🇪",
+    "logo": "/media/wise_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "workforce-australia-sous-chef-the-wharf-visa-sponsorship-available-sydney-new-so-wnp1",
+    "company": "Workforce Australia",
+    "position": "SOUS CHEF - THE WHARF - VISA SPONSORSHIP AVAILABLE",
+    "location": "Sydney, New south wales, Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "wsp-chinese-speaking-graduate-role-with-visa-sponsor-united-kingdom-jnbf",
+    "company": "WSP",
+    "position": "Chinese Speaking Graduate Role (With Visa Sponsor)",
+    "location": "United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/wsp_logo.jpg",
+    "closed_at": "2026-11-18"
+  },
+  {
+    "slug": "hellofresh-indirect-procurement-senior-manager-marketing-all-genders-berlin-berl-n46s",
+    "company": "hellofresh",
+    "position": "Indirect Procurement Senior Manager - Marketing (All genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "hellofresh-senior-category-manager-marketing-all-genders-berlin-berlin-oa16",
+    "company": "hellofresh",
+    "position": "Senior Category Manager – Marketing (All Genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "hellofresh-senior-group-marketing-controller-all-genders-berlin-berlin-ocxc",
+    "company": "hellofresh",
+    "position": "Senior Group Marketing Controller (All Genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "hellofresh-senior-manager-marketing-procurement-all-genders-berlin-berlin-mev3",
+    "company": "hellofresh",
+    "position": "Senior Manager, Marketing Procurement (All Genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "hellofresh-senior-product-delivery-manager-production-f-m-x-berlin-berlin-8ebn",
+    "company": "hellofresh",
+    "position": "Senior Product Delivery Manager, Production (f/m/x)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "justplay-gmbh-platform-qa-chapter-lead-all-genders-berlin-hybrid-kqgv",
+    "company": "JustPlay GmbH",
+    "position": "Platform QA Chapter Lead (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "justplay-gmbh-senior-product-manager-ad-traffic-quality-all-genders-berlin-hybri-eiv3",
+    "company": "JustPlay GmbH",
+    "position": "Senior Product Manager - Ad Traffic Quality (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "justplay-gmbh-senior-product-manager-meta-all-genders-berlin-hybrid-kwsz",
+    "company": "JustPlay GmbH",
+    "position": "Senior Product Manager - Meta (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "sumup-ai-machine-learning-engineer-ii-berlin-berlin-germany-4oqh",
+    "company": "SumUp",
+    "position": "AI / Machine Learning Engineer II",
+    "location": "Berlin, Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-11-16"
+  },
+  {
+    "slug": "hellofresh-paid-search-lead-experimentation-measurement-berlin-berlin-cs7n",
+    "company": "hellofresh",
+    "position": "Paid Search Lead (Experimentation & Measurement)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-09"
+  },
+  {
+    "slug": "hellofresh-senior-marketing-data-analyst-pricing-all-genders-berlin-berlin-xr3p",
+    "company": "hellofresh",
+    "position": "Senior Marketing Data Analyst Pricing (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-09"
+  },
+  {
+    "slug": "wypoon-technologies-ai-agent-engineer-netherlands-foro",
+    "company": "Wypoon Technologies",
+    "position": "AI Agent Engineer",
+    "location": "Netherlands",
+    "country": "Netherlands",
+    "logo": "",
+    "closed_at": "2026-11-09"
+  },
+  {
+    "slug": "hellofresh-associate-director-international-procurement-berlin-berlin-hfeh",
+    "company": "hellofresh",
+    "position": "Associate Director International Procurement",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-05"
+  },
+  {
+    "slug": "hellofresh-global-int-marketing-principal-marketing-analyst-all-genders-berlin-b-jy11",
+    "company": "hellofresh",
+    "position": "[GLOBAL/INT] [MARKETING] Principal Marketing Analyst (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-11-05"
+  },
+  {
+    "slug": "augustus-internship-talent-acquisition-berlin-i13i",
+    "company": "Augustus",
+    "position": "Internship Talent Acquisition",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-11-02"
+  },
+  {
+    "slug": "telnyx-forward-deployed-engineer-dach-munich-kzkb",
+    "company": "Telnyx",
+    "position": "Forward Deployed Engineer, DACH",
+    "location": "Munich",
+    "country": "Munich",
+    "logo": "",
+    "closed_at": "2026-11-02"
+  },
+  {
+    "slug": "hellofresh-senior-manager-global-price-discount-strategy-all-genders-berlin-berl-pufo",
+    "company": "hellofresh",
+    "position": "Senior Manager Global Price & Discount Strategy (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-10-29"
+  },
+  {
+    "slug": "revolut-internship-programme-2027-information-security-engineer-appsec-porto-por-3u8d",
+    "company": "Revolut",
+    "position": "Internship Programme 2027: Information Security Engineer (Appsec)",
+    "location": "Porto,  \n               Porto,  \n               Portugal",
+    "country": "Portugal",
+    "logo": "/media/revolut_logo.jpg",
+    "closed_at": "2026-10-29"
+  },
+  {
+    "slug": "dualentry-site-reliability-engineer-sre-remote-nyc-hq-zfww",
+    "company": "DualEntry",
+    "position": "Site Reliability Engineer (SRE)",
+    "location": "Remote (NYC HQ)",
+    "country": "Remote (NYC HQ)",
+    "logo": "",
+    "closed_at": "2026-10-26"
+  },
+  {
+    "slug": "hellofresh-senior-indirect-procurement-category-manager-marketing-all-genders-be-e5z0",
+    "company": "hellofresh",
+    "position": "Senior Indirect Procurement Category Manager - Marketing (All genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-10-26"
+  },
+  {
+    "slug": "hellofresh-senior-product-manager-ii-consumer-all-genders-berlin-berlin-cz5n",
+    "company": "hellofresh",
+    "position": "Senior Product Manager II, Consumer (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-10-26"
+  },
+  {
+    "slug": "justplay-gmbh-developer-experience-engineer-berlin-germany-e99w",
+    "company": "JustPlay GmbH",
+    "position": "Developer Experience Engineer",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-10-26"
+  },
+  {
+    "slug": "multiverse-computing-research-ai-director-spain-px89",
+    "company": "Multiverse Computing",
+    "position": "Research AI Director",
+    "location": "Spain",
+    "country": "Spain",
+    "logo": "/media/multiversecomputing_logo.jpg",
+    "closed_at": "2026-10-26"
+  },
+  {
+    "slug": "skailark-aviation-finance-data-analyst-d-f-m-munich-ivqj",
+    "company": "Skailark",
+    "position": "Aviation Finance & Data Analyst (d/f/m)",
+    "location": "Munich",
+    "country": "Munich",
+    "logo": "",
+    "closed_at": "2026-10-26"
+  },
+  {
+    "slug": "skailark-senior-manager-aviation-data-munich-veqn",
+    "company": "Skailark",
+    "position": "Senior Manager Aviation Data",
+    "location": "Munich",
+    "country": "Munich",
+    "logo": "",
+    "closed_at": "2026-10-26"
+  },
+  {
+    "slug": "sumup-senior-machine-learning-engineer-berlin-berlin-germany-9qjr",
+    "company": "SumUp",
+    "position": "Senior Machine Learning Engineer",
+    "location": "Berlin, Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-10-26"
+  },
+  {
+    "slug": "n26-regulatory-operations-analyst-berlin-germany-raiz",
+    "company": "N26",
+    "position": "Regulatory Operations Analyst",
+    "location": "Berlin,  \n               Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-10-22"
+  },
+  {
+    "slug": "n26-senior-product-manager-payment-processing-amp-settlement-berlin-germany-aaov",
+    "company": "N26",
+    "position": "Senior Product Manager - Payment Processing &amp; Settlement",
+    "location": "Berlin,  \n               Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-10-22"
+  },
+  {
+    "slug": "n26-site-reliability-engineer-access-team-berlin-germany-3zfw",
+    "company": "N26",
+    "position": "Site Reliability Engineer - Access Team",
+    "location": "Berlin,  \n               Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-10-22"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-golang-berlin-berlin-germany-izzu",
+    "company": "SumUp",
+    "position": "Senior Backend Engineer - Golang",
+    "location": "Berlin, Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-10-22"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-identity-lifecycle-berlin-vtd3",
+    "company": "sumup",
+    "position": "Senior Backend Engineer - Identity Lifecycle",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-10-22"
+  },
+  {
+    "slug": "hellofresh-senior-director-ux-operations-berlin-berlin-xdni",
+    "company": "hellofresh",
+    "position": "(Senior) Director UX, Operations",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-10-19"
+  },
+  {
+    "slug": "intelligent-health-care-australia-full-time-podiatrist-sponsorship-available-por-jkwu",
+    "company": "Intelligent Health Care Australia",
+    "position": "Full-Time Podiatrist - Sponsorship available",
+    "location": "Port macquarie,  \n               New south wales,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-10-19"
+  },
+  {
+    "slug": "justplay-gmbh-video-editor-motion-designer-all-genders-berlin-hybrid-bjeq",
+    "company": "JustPlay GmbH",
+    "position": "Video Editor & Motion Designer (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-10-19"
+  },
+  {
+    "slug": "optiver-global-mobility-manager-amsterdam-noordholland-netherlands-kkb5",
+    "company": "Optiver",
+    "position": "Global Mobility Manager",
+    "location": "Amsterdam,  \n               Noordholland,  \n               Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-10-19"
+  },
+  {
+    "slug": "optiver-senior-end-user-computing-virtual-desktop-engineer-euc-vdi-sydney-new-so-b7b7",
+    "company": "Optiver",
+    "position": "Senior End User Computing - Virtual Desktop Engineer (EUC - VDI)",
+    "location": "Sydney,  \n               New south wales,  \n               Australia",
+    "country": "Australia",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-10-19"
+  },
+  {
+    "slug": "revolut-internship-programme-2027-information-security-engineer-operations-porto-951s",
+    "company": "Revolut",
+    "position": "Internship Programme 2027: Information Security Engineer (Operations)",
+    "location": "Porto,  \n               Porto,  \n               Portugal",
+    "country": "Portugal",
+    "logo": "/media/revolut_logo.jpg",
+    "closed_at": "2026-10-19"
+  },
+  {
+    "slug": "healthcarelink-community-based-occupational-therapist-visa-sponsorship-available-frog",
+    "company": "Healthcarelink",
+    "position": "Community-Based Occupational Therapist - Visa Sponsorship Available",
+    "location": "Adelaide,  \n               South australia,  \n               Australia",
+    "country": "Australia",
+    "logo": "/media/healthcarelink_logo.jpg",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "justplay-gmbh-senior-product-designer-all-genders-berlin-hybrid-s2np",
+    "company": "JustPlay GmbH",
+    "position": "Senior Product Designer (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "monzo-remote-senior-backend-engineer-salford-england-united-kingdom-fs0x",
+    "company": "Monzo",
+    "position": "Remote Senior Backend Engineer",
+    "location": "Salford,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/monzo_bank_logo.jpeg",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "n26-senior-cloud-security-engineer-spain-austria-jaw3",
+    "company": "n26",
+    "position": "Senior Cloud Security Engineer",
+    "location": "Spain, Austria",
+    "country": "Austria",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "n26-senior-manager-risk-controlling-icaap-ilaap-pillar-1-berlin-germany-juzt",
+    "company": "N26",
+    "position": "Senior Manager Risk Controlling - ICAAP / ILAAP (Pillar 1)",
+    "location": "Berlin,  \n               Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "optiver-category-manager-amsterdam-noordholland-netherlands-c9sm",
+    "company": "Optiver",
+    "position": "Category Manager",
+    "location": "Amsterdam,  \n               Noordholland,  \n               Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "university-of-the-west-scotland-lecturer-united-kingdom-ksmc",
+    "company": "University of the West Scotland",
+    "position": "Lecturer",
+    "location": "United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "workforce-australia-mental-health-nursing-jobs-in-se-sydney-visa-sponsorship-ava-d7hn",
+    "company": "Workforce Australia",
+    "position": "Mental Health Nursing jobs in SE Sydney (visa sponsorship available)",
+    "location": "Sydney,  \n               New south wales,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "zalando-financial-analyst-all-genders-ansbach-bavaria-germany-q6fv",
+    "company": "Zalando",
+    "position": "Financial Analyst (all genders)",
+    "location": "Ansbach,  \n               Bavaria,  \n               Germany",
+    "country": "Germany",
+    "logo": "/media/zalando_logo.jpg",
+    "closed_at": "2026-10-15"
+  },
+  {
+    "slug": "alg-talent-specialists-aircraft-painter-singapore-ei3a",
+    "company": "ALG  Talent Specialists",
+    "position": "Aircraft Painter",
+    "location": "Singapore",
+    "country": "Singapore",
+    "logo": "",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "bright-leaf-recruitment-small-animal-night-vet-hospital-liverpool-england-united-yxsi",
+    "company": "Bright Leaf Recruitment",
+    "position": "Small Animal night Vet hospital",
+    "location": "Liverpool,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "hellofresh-senior-it-engineer-mdm-tech-f-m-x-berlin-berlin-tbz7",
+    "company": "hellofresh",
+    "position": "Senior IT Engineer, MDM Tech (f/m/x)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "meeveem-limited-consultant-in-ga-psychiatry-eip-amp-south-lmht-golden-nottingham-zda6",
+    "company": "Meeveem Limited",
+    "position": "Consultant in GA Psychiatry - EIP &amp; South LMHT + Golden",
+    "location": "Nottingham,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "optiver-c-software-engineer-sydney-new-south-wales-australia-x0uz",
+    "company": "Optiver",
+    "position": "C# Software Engineer",
+    "location": "Sydney,  \n               New south wales,  \n               Australia",
+    "country": "Australia",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "plaistow-business-consultants-ltd-global-orthopedic-surgeon-london-england-unite-hexg",
+    "company": "Plaistow Business Consultants Ltd",
+    "position": "Global Orthopedic Surgeon",
+    "location": "London,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "purovets-veterinary-surgeon-rotherham-england-united-kingdom-suf9",
+    "company": "purovets",
+    "position": "Veterinary Surgeon",
+    "location": "Rotherham,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "task-impetus-inc-data-analysts-69606-new-york-new-york-united-states-wu1s",
+    "company": "Task Impetus Inc.",
+    "position": "Data Analysts #69606",
+    "location": "New york,  \n               New york,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "theinncollectiongroup3-head-chef-live-in-wolverhampton-england-united-kingdom-3zcq",
+    "company": "TheInnCollectionGroup3",
+    "position": "Head Chef - Live In",
+    "location": "Wolverhampton,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-10-12"
+  },
+  {
+    "slug": "hellofresh-senior-crm-strategy-manager-reactivations-all-genders-berlin-berlin-95yy",
+    "company": "hellofresh",
+    "position": "Senior CRM Strategy Manager, Reactivations (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-10-08"
+  },
+  {
+    "slug": "justplay-gmbh-senior-product-manager-fraud-all-genders-berlin-hybrid-41hd",
+    "company": "JustPlay GmbH",
+    "position": "Senior Product Manager - Fraud (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-10-08"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-martech-berlin-germany-i78p",
+    "company": "SumUp",
+    "position": "Senior Backend Engineer - MarTech",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-10-08"
+  },
+  {
+    "slug": "senvo-founding-head-of-engineering-berlin-germany-z5oi",
+    "company": "Senvo",
+    "position": "Founding Head of Engineering",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-10-05"
+  },
+  {
+    "slug": "hellofresh-senior-cloud-security-engineer-m-f-x-berlin-berlin-q345",
+    "company": "hellofresh",
+    "position": "Senior Cloud Security Engineer (m,f,x)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-09-28"
+  },
+  {
+    "slug": "hellofresh-senior-product-designer-new-ventures-f-m-x-berlin-berlin-n56h",
+    "company": "hellofresh",
+    "position": "Senior Product Designer, New Ventures (f/m/x)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-09-28"
+  },
+  {
+    "slug": "simscale-gmbh-principal-governance-risk-and-compliance-grc-architect-munich-bre0",
+    "company": "SimScale GmbH",
+    "position": "Principal Governance, Risk and Compliance (GRC) Architect",
+    "location": "Munich",
+    "country": "Munich",
+    "logo": "",
+    "closed_at": "2026-09-28"
+  },
+  {
+    "slug": "sumup-senior-machine-learning-engineer-i-berlin-berlin-germany-pf4x",
+    "company": "SumUp",
+    "position": "Senior Machine Learning Engineer I",
+    "location": "Berlin, Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-09-28"
+  },
+  {
+    "slug": "augustus-internship-berlin-7sjo",
+    "company": "Augustus",
+    "position": "Internship",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "augustus-senior-devops-engineer-berlin-ob7w",
+    "company": "Augustus",
+    "position": "(Senior) DevOps Engineer",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "augustus-senior-software-engineer-berlin-f2r4",
+    "company": "Augustus",
+    "position": "(Senior) Software Engineer",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "clera-founding-engineer-berlin-q5id",
+    "company": "Clera",
+    "position": "Founding Engineer",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "distribusion-technologies-engineering-manager-search-engine-berlin-germany-gr8j",
+    "company": "Distribusion Technologies",
+    "position": "Engineering Manager - Search Engine",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "distribusion-technologies-senior-engineering-manager-supply-domain-berlin-german-i952",
+    "company": "Distribusion Technologies",
+    "position": "Senior Engineering Manager - Supply Domain",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "hellofresh-senior-grc-analyst-m-f-x-berlin-dfoz",
+    "company": "hellofresh",
+    "position": "Senior GRC Analyst (m,f,x)",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "hellofresh-senior-lifecycle-marketing-manager-all-genders-berlin-i70f",
+    "company": "hellofresh",
+    "position": "Senior Lifecycle Marketing Manager (all genders)",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "hellofresh-senior-manager-global-price-discount-strategy-berlin-y8m0",
+    "company": "hellofresh",
+    "position": "Senior Manager, Global Price & Discount Strategy",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "hydrosat-platform-engineer-luxembourg-9qsk",
+    "company": "Hydrosat",
+    "position": "Platform Engineer",
+    "location": "Luxembourg",
+    "country": "Luxembourg",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "relokate-hr-gmbh-junior-immigration-lawyer-m-w-d-partner-network-berlin-1zlx",
+    "company": "relokate HR GmbH",
+    "position": "Junior Immigration Lawyer (m/w/d) - Partner Network",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "secfix-senior-product-designer-remote-europe-bmog",
+    "company": "Secfix",
+    "position": "Senior Product Designer",
+    "location": "Remote-Europe",
+    "country": "Remote-Europe",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "sumup-android-engineer-engagement-mission-berlin-berlin-germany-6hc2",
+    "company": "SumUp",
+    "position": "Android Engineer - Engagement Mission",
+    "location": "Berlin, Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "sumup-ios-engineer-mobile-platform-cologne-north-rhine-westphalia-germany-qli8",
+    "company": "SumUp",
+    "position": "iOS Engineer - Mobile Platform",
+    "location": "Cologne, North Rhine-Westphalia, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-commercial-systems-and-intelligence-berlin-dvpx",
+    "company": "sumup",
+    "position": "Senior Backend Engineer - Commercial Systems and Intelligence",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "urban-sports-club-senior-backend-engineer-golang-berlin-germany-ghg8",
+    "company": "Urban Sports Club",
+    "position": "Senior Backend Engineer (Golang)",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-09-24"
+  },
+  {
+    "slug": "augustus-growth-associate-berlin-hq2c",
+    "company": "Augustus",
+    "position": "Growth Associate",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "augustus-office-events-working-student-berlin-idmb",
+    "company": "Augustus",
+    "position": "Office & Events Working Student",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "clera-account-executive-munich-xv97",
+    "company": "Clera",
+    "position": "Account Executive",
+    "location": "Munich",
+    "country": "Munich",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "clera-full-stack-engineer-remote-vixu",
+    "company": "Clera",
+    "position": "Full Stack Engineer",
+    "location": "remote",
+    "country": "remote",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "justplay-gmbh-developer-experience-engineer-all-genders-berlin-hybrid-wcgp",
+    "company": "JustPlay GmbH",
+    "position": "Developer Experience Engineer (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "justplay-gmbh-employer-branding-manager-all-genders-berlin-hybrid-89vn",
+    "company": "JustPlay GmbH",
+    "position": "Employer Branding Manager (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "justplay-gmbh-executive-accounting-assistant-all-genders-munich-hybrid-3tca",
+    "company": "JustPlay GmbH",
+    "position": "Executive & Accounting Assistant (all genders)",
+    "location": "Munich (Hybrid)",
+    "country": "Munich (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "justplay-gmbh-founders-associate-engagement-innovation-all-genders-berlin-hybrid-e46t",
+    "company": "JustPlay GmbH",
+    "position": "Founders Associate - Engagement Innovation (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "justplay-gmbh-lead-ux-ui-designer-all-genders-berlin-hybrid-33v9",
+    "company": "JustPlay GmbH",
+    "position": "Lead UX/UI Designer (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "justplay-gmbh-qa-lead-all-genders-munich-hybrid-7s5o",
+    "company": "JustPlay GmbH",
+    "position": "QA Lead (all genders)",
+    "location": "Munich (Hybrid)",
+    "country": "Munich (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "justplay-gmbh-senior-data-scientist-all-genders-berlin-hybrid-4gc3",
+    "company": "JustPlay GmbH",
+    "position": "Senior Data Scientist (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "justplay-gmbh-senior-ux-ui-designer-all-genders-berlin-hybrid-vvlw",
+    "company": "JustPlay GmbH",
+    "position": "Senior UX/UI Designer (all genders)",
+    "location": "Berlin (Hybrid)",
+    "country": "Berlin (Hybrid)",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "remotecom-senior-mobility-specialist-germany-immigration-lawyer-fv08",
+    "company": "remotecom",
+    "position": "Senior Mobility Specialist - Germany Immigration Lawyer",
+    "location": "",
+    "country": "",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "remotecom-senior-mobility-specialist-immigration-lawyer-no6c",
+    "company": "remotecom",
+    "position": "Senior Mobility Specialist - Immigration Lawyer",
+    "location": "",
+    "country": "",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "sumup-engineering-manager-website-berlin-germany-kx5u",
+    "company": "SumUp",
+    "position": "Engineering Manager - Website",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "taktile-senior-technical-recruiter-berlin-office-sjuo",
+    "company": "Taktile",
+    "position": "Senior Technical Recruiter",
+    "location": "Berlin Office",
+    "country": "Berlin Office",
+    "logo": "",
+    "closed_at": "2026-09-21"
+  },
+  {
+    "slug": "sails-restaurant-seasonal-cook-naples-florida-united-states-5w4a",
+    "company": "Sails Restaurant",
+    "position": "Seasonal Cook",
+    "location": "Naples,  \n               Florida,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-17"
+  },
+  {
+    "slug": "voice-ai-space-design-engineer-united-states-l341",
+    "company": "Voice AI Space",
+    "position": "Design Engineer",
+    "location": "United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-17"
+  },
+  {
+    "slug": "arculus-infrastructure-engineer-deployments-d-f-m-munich-v65n",
+    "company": "Arculus",
+    "position": "Infrastructure Engineer - Deployments (d/f/m)",
+    "location": "Munich",
+    "country": "Munich",
+    "logo": "",
+    "closed_at": "2026-09-14"
+  },
+  {
+    "slug": "bas-healthcare-1xthoracic-surgery-cardio-thoracic-surgery-mercy-hospital-northwe-e4h3",
+    "company": "BAS Healthcare",
+    "position": "1xThoracic Surgery - Cardio Thoracic Surgery Mercy Hospital Northwest Arkansas (AR)",
+    "location": "Rogers,  \n               Arkansas,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-14"
+  },
+  {
+    "slug": "optiver-institutional-trader-amsterdam-noordholland-netherlands-e2rv",
+    "company": "Optiver",
+    "position": "Institutional Trader",
+    "location": "Amsterdam,  \n               Noordholland,  \n               Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-09-14"
+  },
+  {
+    "slug": "ph-consultation-uk-ltd-client-services-manager-united-kingdom-80my",
+    "company": "PH CONSULTATION UK LTD",
+    "position": "Client Services Manager",
+    "location": "United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-14"
+  },
+  {
+    "slug": "recruitwell-rogers-arkansas-gastroenterology-opening-rogers-arkansas-united-stat-7p7z",
+    "company": "RecruitWell",
+    "position": "Rogers, Arkansas, Gastroenterology Opening",
+    "location": "Rogers,  \n               Arkansas,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-14"
+  },
+  {
+    "slug": "todd-mudie-group-experienced-amp-intermediate-painters-timaru-canterbury-new-zea-mqxu",
+    "company": "Todd Mudie Group",
+    "position": "Experienced &amp; Intermediate Painters",
+    "location": "Timaru,  \n               Canterbury,  \n               New Zealand",
+    "country": "New Zealand",
+    "logo": "",
+    "closed_at": "2026-09-14"
+  },
+  {
+    "slug": "acs-international-schools-social-studies-and-business-amp-enterprise-teacher-liv-fdmz",
+    "company": "ACS International Schools",
+    "position": "Social Studies and Business &amp; Enterprise Teacher",
+    "location": "Liverpool,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "aeyde-senior-collection-merchandiser-shoes-f-m-d-berlin-jbh3",
+    "company": "Aeyde",
+    "position": "(Senior) Collection Merchandiser Shoes (f/m/d)",
+    "location": "Berlin",
+    "country": "Berlin",
+    "logo": "",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "asvsh-accountancy-services-ltd-accountant-london-england-united-kingdom-x45y",
+    "company": "ASVSH ACCOUNTANCY SERVICES LTD",
+    "position": "Accountant",
+    "location": "London,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "easyinfoblog-com-llc-consultant-in-obstetrics-amp-gynaecology-wolverhampton-engl-od6g",
+    "company": "EasyInfoBlog.com LLC",
+    "position": "Consultant in Obstetrics &amp; Gynaecology",
+    "location": "Wolverhampton,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "hellofresh-senior-marketing-automation-engineer-all-genders-berlin-berlin-8rkk",
+    "company": "hellofresh",
+    "position": "Senior Marketing Automation Engineer (all genders)",
+    "location": "Berlin, Berlin",
+    "country": "Berlin",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "itco-solutions-corporation-data-architect-wealth-management-naperville-illinois--dc9f",
+    "company": "ITCO Solutions Corporation",
+    "position": "Data Architect Wealth Management",
+    "location": "Naperville,  \n               Illinois,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "movemeon-senior-interim-talent-consultant-strategic-placements-sheffield-england-2rub",
+    "company": "Movemeon",
+    "position": "Senior Interim Talent Consultant — Strategic Placements",
+    "location": "Sheffield,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "revolut-graduate-programme-2027-software-engineer-android-london-england-united--b41c",
+    "company": "Revolut",
+    "position": "Graduate Programme 2027: Software Engineer (Android)",
+    "location": "London,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/revolut_logo.jpg",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "revolut-graduate-programme-2027-software-engineer-java-london-england-united-kin-rtn9",
+    "company": "Revolut",
+    "position": "Graduate Programme 2027: Software Engineer (Java)",
+    "location": "London,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/revolut_logo.jpg",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "victoria-ventures-ltd-chef-auckland-auckland-new-zealand-s9al",
+    "company": "Victoria Ventures LTD",
+    "position": "Chef",
+    "location": "Auckland,  \n               Auckland,  \n               New Zealand",
+    "country": "New Zealand",
+    "logo": "",
+    "closed_at": "2026-09-10"
+  },
+  {
+    "slug": "albertsons-float-pharmacist-denton-texas-united-states-i3r5",
+    "company": "Albertsons",
+    "position": "Float Pharmacist",
+    "location": "Denton,  \n               Texas,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "allina-health-system-general-outpatient-neurologist-saint-paul-minnesota-united--pfpi",
+    "company": "Allina Health System",
+    "position": "General Outpatient Neurologist",
+    "location": "Saint paul,  \n               Minnesota,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "ascension-internal-medicine-family-medicine-hospitalist-oshkosh-wisconsin-united-nicu",
+    "company": "Ascension",
+    "position": "Internal Medicine / Family Medicine Hospitalist",
+    "location": "Oshkosh,  \n               Wisconsin,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "barchester-healthcare-clinical-development-nurse-hailey-england-united-kingdom-pxuq",
+    "company": "Barchester Healthcare",
+    "position": "Clinical Development Nurse",
+    "location": "Hailey,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "bits-commercial-finance-analyst-fintech-hybrid-impact-wolverhampton-england-unit-64fo",
+    "company": "Bits",
+    "position": "Commercial Finance Analyst – Fintech, Hybrid Impact",
+    "location": "Wolverhampton,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "ccs-group-au-pty-ltd-experienced-diamond-drilling-amp-sawing-operative-relocatio-1oxj",
+    "company": "CCS Group (AU) Pty Ltd",
+    "position": "Experienced Diamond Drilling &amp; Sawing Operative RELOCATION TO PERTH, WA",
+    "location": "Perth,  \n               Western australia,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "costello-medical-inc-project-coordinator-evidence-development-bristol-england-un-h7es",
+    "company": "Costello Medical, Inc.",
+    "position": "Project Coordinator - Evidence Development",
+    "location": "Bristol,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "george-migration-head-chef-tewantin-queensland-australia-4ms7",
+    "company": "George Migration",
+    "position": "Head Chef",
+    "location": "Tewantin,  \n               Queensland,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "honeybee-hires-south-jordan-ut-speech-language-pathologist-slp-pediatric-clinic--9fi0",
+    "company": "Honeybee Hires",
+    "position": "South Jordan, UT | Speech Language Pathologist (SLP) | Pediatric Clinic",
+    "location": "South jordan,  \n               Utah,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "ipeople-infosystems-llc-kafka-developer-new-york-new-york-united-states-iemk",
+    "company": "iPeople Infosystems LLC",
+    "position": "Kafka Developer",
+    "location": "New york,  \n               New york,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "jobexpress-ai-ai-london-england-united-kingdom-cj03",
+    "company": "JobExpress.ai AI职达",
+    "position": "财务与合规助理",
+    "location": "London,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "kayes-amp-associates-associate-attorney-part-time-to-full-time-corporate-busines-4yv1",
+    "company": "Kayes &amp; Associates",
+    "position": "Associate Attorney (Part-Time to Full-Time) – Corporate, Business &amp; Immigration Law",
+    "location": "Diamond bar,  \n               California,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "medical-staff-talent-luxury-yacht-physician-tax-mediterranean-manchester-england-14is",
+    "company": "Medical Staff Talent",
+    "position": "Luxury Yacht Physician: Tax Mediterranean",
+    "location": "Manchester,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "medical-staff-talent-voyage-doctor-tax-luxury-superyacht-wolverhampton-england-u-6ovm",
+    "company": "Medical Staff Talent",
+    "position": "Voyage Doctor: Tax- Luxury Superyacht",
+    "location": "Wolverhampton,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "medical-staff-talent-yacht-concierge-physician-elite-vip-patron-coventry-england-mer9",
+    "company": "Medical Staff Talent",
+    "position": "Yacht Concierge Physician Elite VIP Patron",
+    "location": "Coventry,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "metanlytics-llc-sap-qm-quality-management-lead-consultant-tulsa-oklahoma-united--j8ng",
+    "company": "METANLYTICS LLC",
+    "position": "SAP QM (Quality Management) Lead Consultant",
+    "location": "Tulsa,  \n               Oklahoma,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "nutritious-lifestyles-registered-dietitian-ldn-rd2be-saint-augustine-florida-uni-bsiv",
+    "company": "Nutritious Lifestyles",
+    "position": "Registered Dietitian/LDN/RD2Be",
+    "location": "Saint augustine,  \n               Florida,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "optiver-hr-business-partner-amsterdam-noordholland-netherlands-6e67",
+    "company": "Optiver",
+    "position": "HR Business Partner",
+    "location": "Amsterdam,  \n               Noordholland,  \n               Netherlands",
+    "country": "Netherlands",
+    "logo": "/media/optiver_logo.jpg",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "product-pulse-founding-people-amp-talent-lead-germany-ip1z",
+    "company": "Product Pulse",
+    "position": "Founding People &amp; Talent Lead",
+    "location": "Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "quantum-technologies-llc-sr-gen-ai-engineer-dallas-texas-united-states-aooi",
+    "company": "QUANTUM TECHNOLOGIES LLC",
+    "position": "SR GEN AI Engineer",
+    "location": "Dallas,  \n               Texas,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "raas-infotek-business-intelligence-developer-miami-florida-united-states-s9fe",
+    "company": "Raas Infotek",
+    "position": "Business Intelligence Developer",
+    "location": "Miami,  \n               Florida,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "sails-restaurant-seasonal-restaurant-manager-naples-florida-united-states-n2c1",
+    "company": "Sails Restaurant",
+    "position": "Seasonal Restaurant Manager",
+    "location": "Naples,  \n               Florida,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "source-medical-llc-it-cardiology-opening-in-ashland-ky-ashland-kentucky-united-s-uksp",
+    "company": "Source Medical, LLC.",
+    "position": "IT Cardiology Opening in Ashland, KY",
+    "location": "Ashland,  \n               Kentucky,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "starmerx-international-senior-warehouse-manager-chicago-mandarin-required-chicag-ann3",
+    "company": "Starmerx International",
+    "position": "Senior Warehouse Manager - Chicago - Mandarin Required",
+    "location": "Chicago,  \n               Illinois,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "suntek-corporations-inc-internal-medicine-physician-outpatient-great-falls-monta-nmuc",
+    "company": "Suntek Corporations Inc",
+    "position": "Internal Medicine Physician - Outpatient",
+    "location": "Great falls,  \n               Montana,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "tech-tandem-inc-ai-product-owner-with-p-amp-c-insurance-experience-warren-new-je-a0ij",
+    "company": "Tech Tandem Inc",
+    "position": "AI Product Owner with P&amp;C insurance experience",
+    "location": "Warren,  \n               New jersey,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "the-black-caucus-of-srcd-pediatric-emergency-medicine-in-seattle-seattle-washing-ji8m",
+    "company": "The Black Caucus of SRCD",
+    "position": "Pediatric Emergency Medicine in Seattle",
+    "location": "Seattle,  \n               Washington,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "transformationunitgm-educational-prog-dir-pharmacist-foundation-trainee-pharmaci-zhud",
+    "company": "Transformationunitgm",
+    "position": "Educational Prog. Dir. Pharmacist Foundation Trainee Pharmacists",
+    "location": "Oxford,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "university-of-washington-associate-division-head-for-clinical-affairs-associate--spk8",
+    "company": "University of Washington",
+    "position": "Associate Division Head for Clinical Affairs (Associate or full Professor WOT)",
+    "location": "Seattle,  \n               Washington,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "university-of-washington-open-rank-without-tenure-wot-vascular-neurologist-neuro-urgz",
+    "company": "University of Washington",
+    "position": "Open Rank without tenure (WOT) - Vascular Neurologist (Neurology)",
+    "location": "Seattle,  \n               Washington,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "wave-group-senior-data-scientist-pricing-london-england-united-kingdom-4eg8",
+    "company": "Wave Group",
+    "position": "Senior Data Scientist (Pricing)",
+    "location": "London,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-07"
+  },
+  {
+    "slug": "all-med-search-dialysis-registered-nurses-relocate-to-the-usa-tn-visa-support-ca-w5dn",
+    "company": "All Med Search",
+    "position": "Dialysis Registered Nurses | Relocate to the USA | TN Visa Support",
+    "location": "Calgary,  \n               Alberta,  \n               Canada",
+    "country": "Canada",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "american-society-of-neuroradiology-interventional-radiologist-austin-tx-top-tier-ubek",
+    "company": "American Society of Neuroradiology",
+    "position": "Interventional Radiologist – Austin, TX | Top-Tier Practice | Work-Life Balance + Growth",
+    "location": "Austin,  \n               Texas,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "aml-rightsource-experienced-aml-investigator-financial-crimes-hybrid-highland-ca-w0dh",
+    "company": "AML RightSource",
+    "position": "Experienced AML Investigator - Financial Crimes (Hybrid)",
+    "location": "Highland,  \n               California,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "barchester-healthcare-deputy-general-manager-clinical-llanelli-wales-united-king-58jm",
+    "company": "Barchester Healthcare",
+    "position": "Deputy General Manager Clinical",
+    "location": "Llanelli,  \n               Wales,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "civil-science-civil-engineer-public-works-pe-salt-lake-city-utah-united-states-kmu8",
+    "company": "Civil Science",
+    "position": "Civil Engineer - Public Works (PE)",
+    "location": "Salt lake city,  \n               Utah,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "easyinfoblog-com-llc-motor-vehicle-technician-visa-sponsorship-available-stoke-e-7ikr",
+    "company": "EasyInfoBlog.com LLC",
+    "position": "Motor Vehicle Technician Visa Sponsorship Available",
+    "location": "Stoke,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "english-1-teach-english-entry-level-esl-teacher-leicester-england-united-kingdom-8dw4",
+    "company": "English 1",
+    "position": "Teach English : Entry-Level ESL Teacher",
+    "location": "Leicester,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "healthcarelink-support-community-based-speech-pathologist-visa-sponsorship-avail-g90s",
+    "company": "HealthcareLink Support",
+    "position": "Community-Based Speech Pathologist - Visa Sponsorship Available",
+    "location": "Adelaide,  \n               South australia,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "hellofresh-growth-operations-amp-campaigns-manager-junior-kingston-upon-hull-eng-taeq",
+    "company": "HelloFresh",
+    "position": "Growth Operations &amp; Campaigns Manager (Junior",
+    "location": "Kingston upon hull,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "/media/hellofresh_logo.jpg",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "hq-migration-solutions-panel-beaters-mornington-victoria-australia-iwa6",
+    "company": "HQ Migration Solutions",
+    "position": "Panel Beaters",
+    "location": "Mornington,  \n               Victoria,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "justplay-lead-ux-ui-designer-all-genders-berlin-germany-1y3j",
+    "company": "JustPlay",
+    "position": "Lead UX/UI Designer (all genders)",
+    "location": "Berlin,  \n               Germany",
+    "country": "Germany",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "leongatha-health-pty-ltd-full-time-pharmacist-leongatha-victoria-australia-x88l",
+    "company": "LEONGATHA HEALTH PTY LTD",
+    "position": "Full Time Pharmacist",
+    "location": "Leongatha,  \n               Victoria,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "malmin-dental-care-general-dentist-plve-mentorship-visa-sponsorship-available-ha-28o9",
+    "company": "Malmin Dental Care",
+    "position": "General Dentist PLVE/Mentorship - Visa Sponsorship Available",
+    "location": "Hartlepool,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "medical-jobs-australia-registered-nurse-emergency-amp-acute-permanent-contract-n-9wdi",
+    "company": "Medical Jobs Australia",
+    "position": "Registered Nurse (Emergency &amp; Acute) - Permanent Contract - North East Tasmania - Visa Sponsorship Available!",
+    "location": "Launceston,  \n               Tasmania,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "n26-senior-manager-of-regulatory-project-management-berlin-germany-51ri",
+    "company": "N26",
+    "position": "Senior Manager of Regulatory Project Management",
+    "location": "Berlin,  \n               Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "n26-site-reliability-engineer-observability-berlin-germany-p6wc",
+    "company": "N26",
+    "position": "Site Reliability Engineer - Observability",
+    "location": "Berlin,  \n               Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "n26-team-lead-non-financial-risk-and-internal-controls-berlin-germany-5uuo",
+    "company": "N26",
+    "position": "Team Lead Non-Financial Risk and Internal Controls",
+    "location": "Berlin,  \n               Germany",
+    "country": "Germany",
+    "logo": "/media/n26_logo.jpg",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "naija-uk-connect-limited-b2b-sales-executive-jobs-2026-visa-sponsorship-availabl-xdrh",
+    "company": "Naija UK Connect Limited",
+    "position": "B2B Sales Executive Jobs 2026 – Visa Sponsorship Available",
+    "location": "Luton,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "naija-uk-connect-limited-bookkeeper-accounts-payable-amp-finance-assistant-2026--gkm0",
+    "company": "Naija UK Connect Limited",
+    "position": "Bookkeeper ​/ Accounts Payable &amp; Finance Assistant 2026 – Visa Sponsorship Available",
+    "location": "Stoke,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "naija-uk-connect-limited-head-chef-jobs-2026-visa-sponsorship-available-coventry-ep5d",
+    "company": "Naija UK Connect Limited",
+    "position": "Head Chef Jobs 2026 – Visa Sponsorship Available",
+    "location": "Coventry,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "naija-uk-connect-limited-housekeeping-attendant-jobs-2026-visa-sponsorship-avail-32mj",
+    "company": "Naija UK Connect Limited",
+    "position": "Housekeeping Attendant Jobs 2026 | Visa Sponsorship Available",
+    "location": "London,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "naija-uk-connect-limited-nursery-assistant-visa-sponsorship-available-kingston-u-is5m",
+    "company": "Naija UK Connect Limited",
+    "position": "Nursery Assistant Visa Sponsorship Available",
+    "location": "Kingston upon hull,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "naija-uk-connect-limited-nursery-practitioner-jobs-2026-visa-sponsorship-availab-a0qt",
+    "company": "Naija UK Connect Limited",
+    "position": "Nursery Practitioner Jobs 2026 – Visa Sponsorship Available",
+    "location": "Kingston upon hull,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "naija-uk-connect-limited-nursery-practitioner-visa-sponsorship-available-edinbur-ki0o",
+    "company": "Naija UK Connect Limited",
+    "position": "Nursery Practitioner Visa Sponsorship Available",
+    "location": "Edinburgh,  \n               Scotland,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "numotion-clinic-liaison-yadkinville-north-carolina-united-states-nor6",
+    "company": "Numotion",
+    "position": "Clinic Liaison",
+    "location": "Yadkinville,  \n               North carolina,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "onemedical-group-lead-gp-primary-care-leadership-amp-service-innovation-derby-en-fevw",
+    "company": "Onemedical Group",
+    "position": "Lead GP: Primary Care Leadership &amp; Service Innovation",
+    "location": "Derby,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "protential-resources-edge-bander-operator-ireland-work-permit-amp-relocation-sup-t60k",
+    "company": "Protential Resources",
+    "position": "Edge Bander Operator - IRELAND (Work Permit &amp; Relocation Support)",
+    "location": "Canada",
+    "country": "Canada",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "rehab-alliance-certified-occupational-therapy-assistant-per-diem-oakland-califor-7zjf",
+    "company": "Rehab Alliance",
+    "position": "Certified Occupational Therapy Assistant - Per Diem",
+    "location": "Oakland,  \n               California,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "school-result-digital-marketing-executive-united-kingdom-sponsorship-available-n-e3ps",
+    "company": "School Result",
+    "position": "Digital Marketing Executive | United Kingdom (Sponsorship Available",
+    "location": "Northampton,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "techwaka-clinical-negligence-associate-visa-sponsorship-available-liverpool-engl-9xro",
+    "company": "Techwaka",
+    "position": "Clinical Negligence Associate (Visa Sponsorship Available",
+    "location": "Liverpool,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "techwaka-consultant-in-respiratory-medicine-nottinghamshire-visa-sponsorship-ava-f7wi",
+    "company": "Techwaka",
+    "position": "Consultant In Respiratory Medicine – Nottinghamshire (Visa Sponsorship Available",
+    "location": "York,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "university-of-missouri-academic-child-psychiatrist-ntt-and-mo-cpap-medical-direc-dv5o",
+    "company": "University of Missouri",
+    "position": "Academic Child Psychiatrist (NTT) and MO-CPAP Medical Director",
+    "location": "Columbia,  \n               Missouri,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "university-of-washington-assistant-professor-without-tenure-department-of-pediat-85cm",
+    "company": "University of Washington",
+    "position": "Assistant Professor without tenure, Department of Pediatrics, Division of General Pediatrics",
+    "location": "Seattle,  \n               Washington,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "wave-group-senior-data-scientist-forecasting-london-england-united-kingdom-z4pi",
+    "company": "Wave Group",
+    "position": "Senior Data Scientist (Forecasting)",
+    "location": "London,  \n               England,  \n               United Kingdom",
+    "country": "United Kingdom",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "wispr-flow-platform-engineer-billing-systems-san-francisco-california-united-sta-hjpj",
+    "company": "Wispr Flow",
+    "position": "Platform Engineer, Billing Systems",
+    "location": "San francisco,  \n               California,  \n               United States",
+    "country": "United States",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "workforce-australia-registered-nurse-emergency-department-ed-visa-sponsorship-av-1fcb",
+    "company": "Workforce Australia",
+    "position": "Registered Nurse - Emergency Department (ED) | Visa Sponsorship Available",
+    "location": "Sydney,  \n               New south wales,  \n               Australia",
+    "country": "Australia",
+    "logo": "",
+    "closed_at": "2026-09-03"
+  },
+  {
+    "slug": "sumup-senior-talent-acquisition-partner-london-ifow",
+    "company": "sumup",
+    "position": "Senior Talent Acquisition Partner",
+    "location": "London",
+    "country": "London",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-08-27"
+  },
+  {
+    "slug": "sumup-senior-backend-engineer-cards-berlin-germany-7mo0",
+    "company": "sumup",
+    "position": "Senior Backend Engineer - Cards",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-08-17"
+  },
+  {
+    "slug": "sumup-talent-acquisition-partner-berlin-berlin-germany-hl72",
+    "company": "SumUp",
+    "position": "Talent Acquisition Partner",
+    "location": "Berlin, Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-07-23"
+  },
+  {
+    "slug": "catawiki-engineering-manager-shipping-portugal-ejlb",
+    "company": "Catawiki",
+    "position": "Engineering Manager - Shipping",
+    "location": "Portugal",
+    "country": "Portugal",
+    "logo": "/media/catawiki_logo.jpg",
+    "closed_at": "2026-07-20"
+  },
+  {
+    "slug": "hennge-senior-frontend-engineer-japan-ywn1",
+    "company": "HENNGE",
+    "position": "Senior Frontend Engineer",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "/media/hennge_logo.jpg",
+    "closed_at": "2026-07-20"
+  },
+  {
+    "slug": "multiverse-computing-senior-mlops-engineer-training-inference-optimization-spain-735r",
+    "company": "Multiverse Computing",
+    "position": "Senior MLOps Engineer (Training & Inference Optimization)",
+    "location": "Spain",
+    "country": "Spain",
+    "logo": "/media/multiversecomputing_logo.jpg",
+    "closed_at": "2026-07-20"
+  },
+  {
+    "slug": "paypay-backend-engineer-japan-pbkm",
+    "company": "PayPay",
+    "position": "Backend Engineer",
+    "location": "Japan",
+    "country": "Japan",
+    "logo": "",
+    "closed_at": "2026-07-20"
+  },
+  {
+    "slug": "playson-system-administrator-service-desk-slovakia-pytk",
+    "company": "Playson",
+    "position": "System Administrator/Service Desk",
+    "location": "Slovakia",
+    "country": "Slovakia",
+    "logo": "",
+    "closed_at": "2026-07-20"
+  },
+  {
+    "slug": "sumup-mid-data-analyst-finance-berlin-berlin-germany-4uzm",
+    "company": "SumUp",
+    "position": "Mid Data Analyst - Finance",
+    "location": "Berlin, Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-07-16"
+  },
+  {
+    "slug": "sumup-senior-analytics-engineer-risk-analytics-berlin-germany-jf4i",
+    "company": "SumUp",
+    "position": "Senior Analytics Engineer - Risk Analytics",
+    "location": "Berlin, Germany",
+    "country": "Germany",
+    "logo": "/media/sumup_logo.jpg",
+    "closed_at": "2026-07-06"
+  }
+]

@@ -19,6 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history: build-closed-jobs.js reads past versions of jobs.json
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -27,6 +30,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: List closed jobs (pages that say "position closed" instead of 404)
+        run: node scripts/build-closed-jobs.js
 
       - name: Build CSS
         run: npm run build:css
