@@ -3,8 +3,6 @@ pagination:
   data: jobs
   size: 1
   alias: job
-  # Without this only the first job page is listed in the sitemap.
-  addAllPagesToCollections: true
 permalink: "/visa-sponsored-jobs/{{ job | jobSlug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
