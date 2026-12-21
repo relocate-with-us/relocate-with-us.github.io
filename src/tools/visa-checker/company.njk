@@ -3,6 +3,8 @@ pagination:
   data: companies
   size: 1
   alias: company
+  # Without this only the first page is listed in the sitemap.
+  addAllPagesToCollections: true
 permalink: "/tools/visa-checker/{{ company.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
@@ -155,12 +157,16 @@ eleventyComputed:
     {# Related Country Guides #}
     <h2 class="section-heading mb-4">Related Guides</h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
+      {# Only countries that have a guide page; the rest would be dead links. #}
+      {% set guides = ["australia", "canada", "germany", "ireland", "netherlands", "sweden", "switzerland", "uk"] %}
       {% for c in company.countries %}
-      {% set guideSlug = c | lower | replace(" ", "-") | replace("united kingdom", "uk") %}
+      {% set guideSlug = c | lower | replace("united kingdom", "uk") | replace(" ", "-") %}
+      {% if guideSlug in guides %}
       <a href="/resources/country-guides/{{ guideSlug }}/" class="card p-4 hover:border-brand-300 dark:hover:border-brand-700 group">
         <span class="font-medium text-gray-900 dark:text-white group-hover:text-brand-600 transition-colors">{{ c }} Country Guide</span>
         <span class="block text-sm text-gray-500 dark:text-gray-400 mt-1">Visa info, cost of living, and more</span>
       </a>
+      {% endif %}
       {% endfor %}
     </div>
 

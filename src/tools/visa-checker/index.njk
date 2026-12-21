@@ -286,6 +286,9 @@ description: "Check if a company sponsors work visas. Search 100+ verified tech 
   </div>
 </section>
 
+{% set linkTitle = "Visa sponsorship by company" %}{% set linkItems = companies %}{% set linkBase = "/tools/visa-checker/" %}
+{% include "partials/tool-page-links.njk" %}
+
 {% block scripts %}
 <script>
 (function() {

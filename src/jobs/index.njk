@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+permalink: /jobs/
+eleventyComputed:
+  title: "Visa-Sponsored Jobs by Role & Country ({{ buildMonth }})"
+  description: "Open visa-sponsored jobs grouped by role and country, with live counts. Updated {{ buildDate }}."
+---
+{# Links to every listed role + country page, so crawlers can reach them all. #}
+<section class="bg-gradient-to-b from-brand-50 to-white dark:from-gray-900 dark:to-gray-950 py-12 md:py-16">
+  <div class="max-w-3xl mx-auto px-4">
+    <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white tracking-tight mb-4">Visa-sponsored jobs by role &amp; country</h1>
+    <p class="text-lg text-gray-600 dark:text-gray-400">Live counts of open jobs, updated {{ buildDate }}.</p>
+  </div>
+</section>
+<section class="py-12">
+  <div class="max-w-3xl mx-auto px-4">
+    <ul class="space-y-3">
+      {% for g in jobGroups %}{% if g.listed %}
+      <li><a href="{{ g.url }}" class="text-lg text-brand-600 dark:text-brand-400 hover:underline">{{ g.count }} visa-sponsored {{ g.roleName }}{% if g.where %} in {{ g.where }}{% else %} worldwide{% endif %}</a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </div>
+</section>

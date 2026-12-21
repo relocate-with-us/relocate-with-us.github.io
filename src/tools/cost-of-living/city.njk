@@ -3,6 +3,8 @@ pagination:
   data: costOfLiving.cities
   size: 1
   alias: city
+  # Without this only the first page is listed in the sitemap.
+  addAllPagesToCollections: true
 permalink: "/tools/cost-of-living/{{ city.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:

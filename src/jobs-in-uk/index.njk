@@ -1,15 +1,16 @@
 ---
 layout: layouts/base.njk
-title: "Visa Sponsored Tech Jobs in the UK | Software Engineering & More"
 description: "Find visa-sponsored tech jobs in the United Kingdom with relocation assistance. Browse software engineering, data science, and fintech roles in London, Manchester, Edinburgh and more."
+eleventyComputed:
+  title: "{% set n = jobs | jobsInCountry('United Kingdom') | length %}{% if n > 1 %}{{ n }} {% endif %}Visa-Sponsored Jobs in the UK ({{ buildMonth }})"
 permalink: /jobs-in-uk/
 ---
 
 {% set country_name = "United Kingdom" %}
 {% set country_flag = "🇬🇧" %}
 {% set grouped = jobs | groupByCountry %}
-{% set ukJobs1 = grouped["United Kingdom"] or [] %}
-{% set ukJobs2 = grouped["UK"] or [] %}
+{% set ukJobs1 = jobs | jobsInCountry("United Kingdom") %}
+{% set ukJobs2 = [] %}
 {% set totalUkJobs = (ukJobs1 | length) + (ukJobs2 | length) %}
 
 {% block structuredData %}
@@ -144,6 +145,8 @@ permalink: /jobs-in-uk/
   </div>
 </section>
 
+{% set linkCountry = "United Kingdom" %}{% include "partials/role-links.njk" %}
+
 {# Job Listings #}
 <section class="py-12">
   <div class="max-w-3xl mx-auto px-4">
@@ -154,7 +157,7 @@ permalink: /jobs-in-uk/
 
     <div class="space-y-4">
       {% for job in jobs %}
-      {% if "United Kingdom" in job.location or "UK 🇬🇧" in job.location %}
+      {% if (job | jobCountry) == "United Kingdom" %}
       <div class="job-card">
         <div class="flex flex-col sm:flex-row sm:items-start gap-4">
           <img src="{{ job | companyLogo }}" alt="{{ job.company }}" class="w-12 h-12 rounded-lg object-cover shrink-0" loading="lazy" onerror="this.onerror=null;this.src='/favicon/android-chrome-192x192.png'">

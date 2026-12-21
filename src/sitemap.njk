@@ -5,7 +5,7 @@ eleventyExcludeFromCollections: true
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {%- for page in collections.all %}
-  {%- if not page.data.eleventyExcludeFromCollections and '/relocation-jobs/' not in page.url and '/relocate-jobs/' not in page.url and '/privacy-policy/' not in page.url and '/terms-of-service/' not in page.url %}
+  {%- if not page.data.eleventyExcludeFromCollections and not page.data.noindex and '/relocation-jobs/' not in page.url and '/relocate-jobs/' not in page.url and '/privacy-policy/' not in page.url and '/terms-of-service/' not in page.url %}
   <url>
     <loc>{{ site.url }}{{ page.url }}</loc>
     <lastmod>{{ page.date | isoDate }}</lastmod>

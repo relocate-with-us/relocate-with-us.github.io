@@ -342,6 +342,9 @@ description: "Compare cost of living between 14 major tech cities worldwide. See
   </div>
 </section>
 
+{% set linkTitle = "Cost of living by city" %}{% set linkItems = costOfLiving.cities %}{% set linkBase = "/tools/cost-of-living/" %}
+{% include "partials/tool-page-links.njk" %}
+
 {% block scripts %}
 <script>
 (function() {

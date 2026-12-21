@@ -1,7 +1,8 @@
 ---
 layout: layouts/base.njk
-title: "Tech Jobs by Role with Visa Sponsorship | Find Your Perfect Position"
 description: "Browse visa-sponsored tech jobs by role. Find software engineering, data science, DevOps, and other tech positions with relocation support across Europe."
+eleventyComputed:
+  title: "{{ jobs | length }} Visa-Sponsored Jobs by Role ({{ buildMonth }})"
 permalink: /jobs-by-role/
 ---
 
@@ -44,6 +45,8 @@ permalink: /jobs-by-role/
     </p>
   </div>
 </section>
+
+{% set linkCountry = "" %}{% include "partials/role-links.njk" %}
 
 {# Role Navigation #}
 <section class="sticky top-16 z-40 bg-white/80 dark:bg-gray-950/80 backdrop-blur-lg border-b border-gray-200 dark:border-gray-800">
