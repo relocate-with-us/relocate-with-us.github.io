@@ -219,4 +219,4 @@ The move takes effort — the housing market is brutal and the bureaucracy takes
 
 *Browse open roles at Amsterdam tech companies with visa sponsorship → [Jobs in the Netherlands](/jobs-in-netherlands/)*
 
-*Also read: [Highly Skilled Migrant Visa Netherlands — Complete 2026 Guide](/blog/highly-skilled-migrant-visa-netherlands-jobs/)*
+*Also read: [Highly Skilled Migrant Visa Netherlands — Complete 2026 Guide](/blog/posts/highly-skilled-migrant-visa-netherlands-jobs/)*

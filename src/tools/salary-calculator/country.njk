@@ -3,6 +3,8 @@ pagination:
   data: salaryData.countries
   size: 1
   alias: country
+  # Without this only the first page is listed in the sitemap.
+  addAllPagesToCollections: true
 permalink: "/tools/salary-calculator/{{ country.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:

@@ -1,0 +1,17 @@
+{# Links to the listed role pages for one country (set linkCountry first),
+   or to the worldwide role pages (linkCountry = ""). Data: src/_data/jobGroups.js #}
+{% set roleLinks = [] %}
+{% for g in jobGroups %}{% if g.listed and g.country == linkCountry %}{% set _ = roleLinks.push(g) %}{% endif %}{% endfor %}
+{% if roleLinks.length %}
+<section class="pt-8">
+  <div class="max-w-3xl mx-auto px-4">
+    <h2 class="text-sm font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-3">Browse by role{% if linkCountry %} in {{ linkCountry }}{% endif %}</h2>
+    <div class="flex flex-wrap gap-2">
+      {% for g in roleLinks %}
+      <a href="{{ g.url }}" class="px-3 py-1.5 text-sm rounded-lg bg-brand-50 dark:bg-brand-900/30 text-brand-700 dark:text-brand-300 hover:bg-brand-100">{{ g.roleLabel }} ({{ g.count }})</a>
+      {% endfor %}
+      <a href="/jobs/" class="px-3 py-1.5 text-sm rounded-lg text-gray-600 dark:text-gray-400 hover:underline">All roles &amp; countries →</a>
+    </div>
+  </div>
+</section>
+{% endif %}

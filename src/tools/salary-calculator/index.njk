@@ -353,6 +353,9 @@ description: "Calculate your take-home salary in Germany, Netherlands, UK, Swede
   </div>
 </section>
 
+{% set linkTitle = "Take-home pay by country" %}{% set linkItems = salaryData.countries %}{% set linkBase = "/tools/salary-calculator/" %}
+{% include "partials/tool-page-links.njk" %}
+
 {% block scripts %}
 <script>
 (function() {

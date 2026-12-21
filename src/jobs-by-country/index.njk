@@ -1,7 +1,8 @@
 ---
 layout: layouts/base.njk
-title: "Visa Sponsored Jobs by Country | Find Tech Jobs Abroad"
 description: "Browse visa-sponsored tech jobs organized by country. Find software engineering, data science, and other tech roles with relocation support in Europe and beyond."
+eleventyComputed:
+  title: "{{ jobs | length }} Visa-Sponsored Jobs by Country ({{ buildMonth }})"
 permalink: /jobs-by-country/
 ---
 

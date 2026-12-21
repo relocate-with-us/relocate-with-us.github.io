@@ -1,9 +1,19 @@
 const { EleventyRenderPlugin } = require("@11ty/eleventy");
 
 const jobSlug = require("./scripts/lib/job-slug");
+const { countryOf } = require("./scripts/lib/job-categories");
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPlugin(EleventyRenderPlugin);
+
+  // "December 2026": the month the site was built, used in page titles.
+  // The site rebuilds every day the job list changes, so it stays current.
+  eleventyConfig.addGlobalData("buildDate", () =>
+    new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })
+  );
+  eleventyConfig.addGlobalData("buildMonth", () =>
+    new Date().toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })
+  );
 
   // Passthrough copies (paths relative to project root)
   eleventyConfig.addPassthroughCopy({ "media": "media" });
@@ -56,6 +66,10 @@ module.exports = function (eleventyConfig) {
     }
     return "Just now";
   });
+
+  // Country of a job ("GB", "UK 🇬🇧" -> "United Kingdom"), and the jobs in one country.
+  eleventyConfig.addFilter("jobCountry", (job) => countryOf(job));
+  eleventyConfig.addFilter("jobsInCountry", (jobs, name) => (jobs || []).filter((j) => countryOf(j) === name));
 
   // Slug filter for job URLs
   eleventyConfig.addFilter("jobSlug", jobSlug);

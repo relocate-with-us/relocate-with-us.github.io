@@ -1,0 +1,12 @@
+{# Plain links to every page of a tool, so crawlers can reach them all.
+   Set linkTitle, linkItems (each with .slug and .name) and linkBase first. #}
+<section class="py-10">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="section-heading mb-4">{{ linkTitle }}</h2>
+    <div class="flex flex-wrap gap-2">
+      {% for item in linkItems %}
+      <a href="{{ linkBase }}{{ item.slug }}/" class="px-3 py-1.5 text-sm rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:text-brand-600">{{ item.name }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

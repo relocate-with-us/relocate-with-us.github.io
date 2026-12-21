@@ -1,8 +1,9 @@
 ---
 layout: layouts/base.njk
-title: "Visa Sponsorship Jobs"
 description: "Tech jobs whose postings or a known sponsor list show visa sponsorship. Relocation assistance is listed only when the posting says so."
 ogImage: "https://visajobs.xyz/media/og-image.png"
+eleventyComputed:
+  title: "{{ jobs | length }} Visa Sponsorship Jobs Open Now ({{ buildMonth }})"
 ---
 
 {% block structuredData %}
